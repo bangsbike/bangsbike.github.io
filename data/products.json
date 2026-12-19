@@ -1,0 +1,17 @@
+{
+ "updated": "2026-12-19T05:21:58.389Z",
+ "items": [
+  {
+   "id": "m19feu92",
+   "type": "전기자전거",
+   "brand": "퀄리스포츠",
+   "name": "26퀄리 엑스트론 투어",
+   "colors": [
+    "블랙"
+   ],
+   "price": 1690000,
+   "stock": true,
+   "photo": "data/photos/m19feu92-1j7e81o.jpg"
+  }
+ ]
+}
