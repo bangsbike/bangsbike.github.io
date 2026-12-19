@@ -25,6 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&text=%EB%B0%A9%EC%8A%A4%EB%B0%94%EC%9D%B4%ED%81%AC&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0a0f24;--up:#141c42;--ink:#f6f4ee;--sub:#b9c0dc;--gold:#f3c57c;--red:#d8423d;--line:#ffffff24}
 *{box-sizing:border-box;min-width:0}
@@ -46,39 +47,31 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 
 <style>
 .top{border-bottom:1px solid var(--line)}.top .w{display:flex;align-items:center;height:72px}.lo{height:46px;width:auto;display:block;aspect-ratio:400/203.2}
-.hero{position:relative;height:calc(100svh - 73px);min-height:600px;max-height:1000px;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
-.hero picture{position:absolute;inset:0;z-index:-2;opacity:0;animation:sl 14s infinite both}
-.hero picture:nth-of-type(1){opacity:1;animation-name:s1}
-.hero img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:zm 18s ease-in-out infinite alternate}
-@keyframes s1{0%,44%{opacity:1}52%,92%{opacity:0}100%{opacity:1}}
-@keyframes sl{0%,44%{opacity:0}52%,92%{opacity:1}100%{opacity:0}}
-@keyframes zm{from{transform:scale(1)}to{transform:scale(1.1)}}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0a0f24 3%,#0a0f24e0 32%,#0a0f2440 66%,#0a0f2470)}
-.hero .w{padding-bottom:36px}
-.hero h1 small{display:block;font-size:clamp(20px,2.6vw,34px);letter-spacing:-.03em;color:var(--gold);margin-bottom:12px}
-.hero h1 span{display:block;font-size:clamp(56px,18vw,190px);line-height:1.02;letter-spacing:-.05em;margin-left:-.03em}
-.hero p{margin-top:8px;font-size:17px;color:#dfe3f3}
-.hero .cp{margin-top:22px;font-size:clamp(21px,2.3vw,30px);font-weight:600;letter-spacing:-.03em;color:#fff}
-.hero .now{margin-top:6px;color:#fff;font-weight:600}
-.hero .lk{min-height:44px;padding:0 20px;margin-top:16px;font-size:16px}
+.hero{position:relative;height:calc(100svh - 73px);min-height:560px;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 42%}.hero>img.my{object-position:50% 50%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#0a0f24 0,#0a0f24e0 18%,#0a0f2480 38%,#0a0f2400 60%)}
+.hero .w{padding-bottom:30px;text-shadow:0 2px 18px #0a0f24b0}
+.hero h1 b{display:block;width:max-content;font:400 clamp(72px,21.4vw,270px)/.98 "Black Han Sans","Gothic A1","Malgun Gothic",sans-serif;font-size:min(21.4vw,34svh,270px);letter-spacing:-.035em;margin-left:-.07em;transform:skewX(-8deg);transform-origin:0 100%}
+.hero h1 span{display:block;margin-top:14px;font-size:clamp(20px,5.5vw,42px);letter-spacing:-.045em;line-height:1.25}
+.hero p{margin-top:6px;font-size:clamp(16px,1.6vw,21px);color:#e6e9f6}
+.hero .go{margin-top:22px}.hero .go .b{text-shadow:none}.hero .go .b:last-child{background:#0a0f2480;border-color:#fff}
+.hero .dn{display:grid;place-items:center;width:48px;height:48px;margin:12px auto -14px;color:#fff;animation:dn 1.8s ease-in-out 4}.hero .dn svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+@keyframes dn{50%{transform:translateY(8px)}}
+@media(max-width:759px){.hero .w{padding-bottom:20px}.hero .go{gap:8px;flex-wrap:nowrap;margin-top:18px}.hero .go .b{min-height:52px;padding:0 12px;font-size:min(16px,4.1vw);letter-spacing:-.04em;white-space:nowrap;flex:1 1 auto}.hero .go .b:first-child{padding:0 16px}}
+@media(max-width:340px){.hero .go{flex-wrap:wrap}}
+@media(min-width:760px){.hero>img{object-position:50% 56%}.hero h1 b{font-size:min(14vw,25svh,230px)}.hero::after{background:linear-gradient(0deg,#0a0f24 0,#0a0f24cc 16%,#0a0f2466 36%,#0a0f2400 62%)}}
 footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-@media(min-width:760px){.hero h1 span{font-size:min(15vw,23svh,190px)}.hero .r{display:flex;justify-content:space-between;align-items:end;gap:32px}}
-@media(max-width:759px){.hero .go{display:none}.hero .f img{object-fit:contain;object-position:top;animation:none}.hero::after{background:linear-gradient(0deg,#0a0f24 12%,#0a0f24d9 30%,#0a0f2470 42%,#0a0f2400 54%)}.hero .w{padding-bottom:22px}.hero h1 small{font-size:18px;margin-bottom:8px}.hero h1 span{font-size:13.6vw}.hero .cp{margin-top:14px;font-size:20px}.hero p{margin-top:4px;font-size:16px}.hero .nb{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}.hero .nb .now{margin:0}.hero .lk{margin:0;min-height:44px;padding:0 16px;font-size:15px;flex:none}}
-.hero .f.cv img{object-fit:cover!important;object-position:50% 40%!important;-webkit-mask:none!important;mask:none!important}
-@media(min-width:760px){.hero .f img{object-fit:contain;object-position:100% 50%;animation:none;-webkit-mask:linear-gradient(270deg,#000 calc((100svh - 73px)*.36),#0000 calc(min(100svh - 73px,1000px)*.54));mask:linear-gradient(270deg,#000 calc((100svh - 73px)*.36),#0000 calc(min(100svh - 73px,1000px)*.54))}
-.hero::after{background:linear-gradient(90deg,#0a0f24cc 20%,#0a0f2400 75%),linear-gradient(0deg,#0a0f24 3%,#0a0f2499 22%,#0a0f2400 50%)}}
 </style>
 <div class="top"><div class="w"><svg class="lo" viewBox="0 0 400 203.2" role="img" aria-label="방스바이크 로고"><path id="lg" fill="#f3c57c" d="M302.4 203.1C296.9 202.8 292.4 202.2 287.3 200.9C284.3 200.2 280.5 198.9 277.9 197.9C277.4 197.7 276.9 197.5 276.8 197.4C275.0 196.8 270.4 194.4 267.8 192.9C264.4 190.8 260.2 187.9 257.8 185.7C257.4 185.4 256.4 184.5 256.1 184.3C254.1 182.5 251.0 179.3 248.8 176.6C241.1 167.4 235.6 155.8 233.3 144.4C233.3 144.0 233.1 143.4 233.1 143.0C232.3 139.1 231.9 134.5 231.9 129.8C231.9 120.8 233.4 112.1 236.4 104.3C236.6 103.7 236.8 103.2 236.9 103.0C237.0 102.8 237.2 102.1 237.5 101.5C237.7 100.9 238.0 100.3 238.1 100.0C239.2 97.4 242.2 92.0 244.4 88.6C247.8 83.7 252.0 78.9 256.6 74.8C264.3 68.0 275.0 62.0 284.0 59.5C284.2 59.4 284.7 59.3 285.2 59.1C286.5 58.8 289.0 58.1 290.1 57.9C300.8 55.8 311.7 55.9 321.2 58.1C321.5 58.2 322.2 58.3 322.8 58.5C332.7 60.8 343.8 66.3 351.3 72.6C351.4 72.7 351.8 73.0 352.1 73.3C358.6 78.7 364.5 85.6 368.6 92.8C369.1 93.5 369.3 94.0 370.3 95.7C371.8 98.4 371.8 101.0 370.2 103.3C367.8 106.9 362.0 106.9 359.6 103.4C359.4 103.1 359.1 102.8 359.0 102.6C358.9 102.4 358.6 101.9 357.8 100.5C350.6 87.4 337.8 76.9 323.4 72.4C322.8 72.2 322.1 72.0 321.9 71.9C318.4 70.8 312.8 69.9 308.1 69.7C299.0 69.2 289.0 71.1 281.0 74.7C280.9 74.8 280.7 74.8 280.7 74.8C280.4 74.8 275.8 77.3 274.1 78.3C248.3 94.1 238.1 126.1 250.1 153.9C256.0 167.4 267.3 178.7 280.7 184.6C281.4 184.9 282.0 185.2 282.1 185.3C283.0 185.7 285.5 186.6 287.2 187.1C300.6 191.4 315.7 190.7 328.6 185.2C328.9 185.0 329.4 184.8 329.7 184.7C339.1 180.7 348.2 173.2 354.4 164.4C355.4 162.9 356.6 161.1 356.6 161.0C356.5 161.0 355.0 160.0 353.4 158.9C351.0 157.3 349.0 156.0 347.1 154.7C346.1 154.1 345.0 153.4 344.5 153.1C344.0 152.7 342.7 151.9 341.6 151.2C340.5 150.4 339.1 149.5 338.4 149.0C337.7 148.6 336.2 147.6 335.0 146.8C333.8 146.0 332.4 145.1 331.9 144.7C330.8 144.0 328.9 142.8 326.2 141.0C324.5 139.8 322.6 138.6 320.2 137.0C319.4 136.5 318.7 136.0 318.5 135.9L318.2 135.7L318.0 136.0C310.0 145.3 295.2 141.9 292.3 130.1C289.8 120.0 298.7 110.3 308.9 112.0C310.3 112.3 309.9 112.1 313.5 114.3C315.7 115.6 317.3 116.7 317.7 117.0C317.9 117.1 318.6 117.6 319.3 118.0C320.0 118.5 321.5 119.5 322.6 120.2C323.7 121.0 325.2 121.9 325.9 122.4C326.6 122.9 328.0 123.7 328.9 124.4C329.9 125.0 331.2 125.9 331.8 126.2C332.3 126.6 333.7 127.5 334.9 128.3C336.0 129.0 337.5 130.0 338.1 130.4C338.7 130.8 339.9 131.6 340.7 132.1C344.2 134.4 345.4 135.2 348.1 137.0C349.8 138.1 352.0 139.6 353.0 140.2C354.0 140.9 355.2 141.7 355.7 142.0C356.2 142.4 357.6 143.3 358.8 144.1C361.4 145.7 362.3 146.3 364.0 147.5C366.5 149.1 369.4 151.0 374.3 154.3C376.6 155.8 379.1 157.4 379.8 157.9C380.5 158.4 382.6 159.7 384.4 160.9C389.7 164.4 389.9 164.6 391.4 165.5C398.2 170.0 398.5 170.2 399.4 172.3C402.2 179.0 395.1 185.5 388.7 182.1C388.1 181.8 387.5 181.4 382.8 178.3C381.8 177.6 380.6 176.8 380.1 176.5C379.6 176.2 378.3 175.3 377.1 174.5C376.0 173.8 374.4 172.8 373.8 172.3C370.0 169.8 369.3 169.4 368.6 168.9C367.6 168.3 367.7 168.3 367.3 168.9C365.7 171.5 362.5 175.9 360.8 177.7C360.6 177.9 360.2 178.4 359.8 178.8C345.4 194.9 323.8 204.1 302.4 203.1ZM70.6 198.9C68.3 198.8 65.5 198.5 62.9 198.1C61.3 197.9 60.9 197.9 59.1 197.5C42.4 194.2 26.9 184.9 16.3 171.6C15.4 170.5 15.0 170.0 13.7 168.3C9.5 162.6 5.5 154.6 3.3 147.2C2.8 145.6 2.0 142.8 1.8 141.7C1.3 139.2 1.0 137.4 0.8 136.1C-0.7 125.7 -0.0 115.7 2.7 105.6C3.1 104.2 4.5 100.1 4.7 99.6C4.8 99.5 5.0 99.0 5.2 98.5C6.1 96.0 7.2 93.7 8.5 91.2C9.6 89.2 11.3 86.4 12.2 85.0C12.3 84.9 12.4 84.7 12.4 84.7C12.4 84.6 13.8 82.6 14.7 81.4C17.2 78.1 20.4 74.6 23.2 72.0C23.9 71.4 24.4 70.8 24.5 70.8C25.2 70.1 26.9 68.7 28.7 67.3C30.0 66.3 33.1 64.1 34.6 63.2C35.1 62.9 35.3 62.8 35.2 62.7C35.2 62.5 34.3 60.8 32.2 56.7C31.4 55.2 30.6 53.7 29.0 50.5C28.6 49.8 28.1 48.8 27.9 48.5C27.8 48.1 27.3 47.1 26.9 46.3C26.4 45.5 25.9 44.5 25.7 44.1C25.5 43.6 24.9 42.6 24.5 41.8C23.6 39.9 21.6 36.1 20.9 34.7C19.8 32.7 18.2 29.5 17.4 27.9C16.9 27.1 15.9 25.0 15.0 23.3C11.2 16.0 11.2 16.0 11.0 14.7C10.5 11.3 12.4 8.4 16.0 7.2C17.8 6.6 18.7 6.3 19.7 5.8C20.2 5.6 20.6 5.4 20.7 5.3C21.1 5.2 22.0 4.8 22.8 4.4C23.2 4.3 24.1 3.9 25.3 3.5C27.0 2.8 30.2 1.9 32.1 1.4C32.5 1.3 33.1 1.2 33.3 1.1C34.6 0.8 36.8 0.5 38.4 0.3C38.8 0.2 39.4 0.2 39.8 0.1C40.7 0.0 45.5 0.0 46.3 0.1C46.7 0.2 47.3 0.3 47.8 0.3C54.5 1.2 60.4 4.4 64.8 9.5C66.3 11.2 66.5 11.6 67.3 13.2C67.4 13.5 67.5 13.8 67.6 13.9C67.9 14.5 68.6 16.4 68.9 17.5C68.9 17.8 69.1 18.1 69.1 18.3C69.2 18.5 69.3 18.8 69.3 19.1C69.4 19.4 69.5 19.9 69.6 20.4C70.9 26.3 70.3 33.6 68.2 38.2C68.2 38.3 68.0 38.7 67.8 39.2C65.7 44.0 61.8 48.9 57.2 52.6C56.9 52.7 56.6 53.0 56.3 53.2C56.1 53.4 55.7 53.7 55.4 53.9C54.7 54.4 54.8 54.5 56.0 54.2C75.6 49.3 97.0 53.1 114.0 64.4C115.2 65.2 115.8 65.6 117.3 66.7C118.0 67.2 120.6 69.3 120.8 69.5C120.8 69.5 121.0 69.7 121.3 69.9C121.8 70.3 122.7 71.2 123.7 72.1C131.1 78.9 137.5 88.3 141.5 98.1C142.2 99.8 143.1 102.4 143.4 103.5C143.5 103.7 143.7 104.3 143.8 104.8C145.1 109.1 146.1 114.5 146.5 119.1C146.7 121.7 146.7 122.4 146.7 125.4C146.7 128.5 146.7 130.6 146.4 132.6C146.4 132.9 146.3 133.5 146.3 133.8C146.1 135.4 145.8 137.5 145.5 139.2C145.4 139.4 145.4 139.8 145.3 140.1C145.1 141.3 144.5 143.7 144.1 145.1C144.0 145.4 143.9 145.8 143.8 146.1C143.7 146.4 143.7 146.7 143.6 146.8C143.6 146.9 143.4 147.4 143.2 148.0C142.8 149.3 141.8 152.3 141.5 152.8C141.5 152.9 141.4 153.2 141.2 153.5C140.9 154.4 140.0 156.4 139.2 158.1C132.1 172.3 120.5 184.0 106.2 191.1C105.2 191.7 102.2 193.1 102.1 193.1C102.1 193.1 101.8 193.2 101.4 193.4C95.5 195.9 88.4 197.7 81.1 198.5C78.6 198.8 73.2 199.0 70.6 198.9ZM77.1 185.5C81.4 185.2 85.3 184.6 89.4 183.5C95.9 181.7 102.4 178.6 107.9 174.8C117.7 167.8 125.0 158.5 129.4 147.4C129.9 146.0 130.6 144.2 130.9 143.2C132.2 138.7 132.9 134.8 133.3 130.6C134.6 115.0 130.0 99.9 120.1 87.6C119.7 87.1 118.5 85.7 118.1 85.3C112.0 78.6 105.5 73.9 97.4 70.3C94.6 69.1 90.2 67.6 87.4 67.0C87.3 67.0 87.0 66.9 86.7 66.8C85.8 66.6 84.6 66.4 83.8 66.3C83.3 66.2 82.8 66.1 82.6 66.1C78.5 65.4 72.3 65.2 68.0 65.6C65.8 65.8 65.5 65.9 65.2 65.9C65.1 65.9 64.7 66.0 64.5 66.0C64.3 66.0 64.0 66.1 63.8 66.1C63.7 66.1 63.3 66.2 63.0 66.3C62.5 66.3 60.9 66.6 60.0 66.8C59.8 66.9 59.5 67.0 59.3 67.0C59.2 67.0 59.1 67.1 59.1 67.1C59.1 67.1 59.0 67.1 58.9 67.1C58.5 67.1 53.6 68.6 53.4 68.8C53.4 68.8 54.8 71.7 56.5 74.9C56.7 75.4 57.2 76.3 57.6 77.1C58.5 78.8 59.3 80.4 59.9 81.7C60.2 82.2 60.8 83.3 61.2 84.1C61.6 84.8 62.1 85.9 62.4 86.4C63.7 88.9 64.0 89.6 64.7 90.9C65.1 91.7 65.6 92.7 65.8 93.1C66.1 93.5 66.6 94.5 66.9 95.2C68.2 97.6 70.7 102.5 71.7 104.4C71.9 104.9 72.6 106.2 73.1 107.3C74.3 109.5 75.2 111.2 75.2 111.3C75.3 111.3 75.6 111.4 76.1 111.5C85.4 113.5 90.4 123.7 86.2 132.3C81.8 141.6 69.3 143.5 62.2 136.0C57.0 130.3 56.9 121.7 62.1 115.9L62.5 115.5L62.2 115.0C62.1 114.7 61.6 113.8 61.1 112.9C60.6 112.0 60.1 110.9 59.9 110.5C59.7 110.0 59.2 109.1 58.8 108.3C58.4 107.6 57.8 106.5 57.5 105.9C57.2 105.3 56.6 104.2 56.3 103.5C55.9 102.7 55.4 101.7 55.0 101.1C54.7 100.5 54.2 99.3 53.8 98.6C53.4 97.8 52.9 96.9 52.7 96.6C52.6 96.3 52.1 95.3 51.6 94.4C51.2 93.5 50.7 92.6 50.5 92.2C50.3 91.9 49.8 90.9 49.4 90.1C48.4 88.2 47.5 86.3 46.7 84.9C45.1 81.8 43.9 79.4 43.2 78.2C41.8 75.3 41.4 74.6 41.3 74.6C41.0 74.6 35.3 78.8 33.8 80.2C33.6 80.4 33.1 80.9 32.6 81.3C26.9 86.5 21.5 93.9 18.5 100.8C14.2 110.6 12.6 120.4 13.5 130.8C16.0 159.6 38.9 182.7 67.8 185.4C68.4 185.4 69.4 185.5 71.5 185.6C72.3 185.7 76.0 185.6 77.1 185.5ZM220.3 153.5C218.4 153.1 218.0 152.7 214.9 147.5C212.3 143.0 198.7 120.5 198.7 120.4C198.6 120.4 198.6 122.2 198.6 134.9C198.6 149.7 198.6 150.2 198.3 150.9C197.2 153.8 192.9 154.2 191.1 151.6C190.9 151.1 190.7 150.6 190.6 149.9C190.5 148.7 190.6 106.3 190.7 105.9C191.5 103.6 194.2 102.5 196.5 103.7C197.4 104.1 198.0 104.8 198.4 105.8C198.5 106.2 200.2 109.0 203.5 114.5C206.1 119.0 208.7 123.2 209.1 124.0C209.6 124.7 210.5 126.2 211.1 127.2C211.7 128.2 212.5 129.6 213.0 130.4C215.3 134.2 217.0 137.0 217.0 137.0C217.1 137.0 217.1 131.1 217.1 122.1C217.1 109.2 217.1 107.1 217.2 106.7C218.1 102.9 224.0 102.9 224.9 106.7C225.1 107.5 225.1 150.1 224.9 150.8C224.4 152.7 222.3 153.9 220.3 153.5ZM150.1 153.1C148.3 152.7 147.0 151.2 147.1 149.5C147.2 149.0 147.3 148.4 148.2 146.1C148.4 145.4 149.1 143.5 149.6 141.9C150.2 140.4 150.7 138.8 150.8 138.5C150.9 138.2 151.3 137.2 151.6 136.4C151.8 135.6 152.3 134.4 152.5 133.7C152.8 133.0 153.6 130.5 154.4 128.2C155.2 125.9 156.0 123.7 156.1 123.4C156.2 123.1 156.8 121.5 157.3 120.0C157.9 118.4 158.4 116.9 158.4 116.7C158.6 116.4 159.4 114.0 159.7 113.2C159.7 113.1 159.8 112.8 159.9 112.4C160.1 112.1 160.6 110.6 161.1 109.0C162.6 104.9 162.8 104.6 164.1 103.9C166.3 102.9 168.4 103.1 169.7 104.4C170.4 105.1 170.7 105.7 171.9 109.4C172.0 109.6 172.4 110.8 172.9 112.2C173.4 113.6 173.9 115.1 174.1 115.5C174.2 115.9 174.5 116.9 174.8 117.6C175.0 118.3 175.5 119.5 175.8 120.3C176.0 121.1 176.5 122.4 176.7 123.1C177.0 123.9 177.5 125.5 178.0 126.6C178.4 127.8 178.9 129.2 179.1 129.8C179.3 130.4 179.5 131.0 179.6 131.2C179.6 131.4 180.1 132.7 180.5 134.0C181.0 135.4 181.9 137.8 182.5 139.5C184.0 144.0 184.8 146.2 185.2 147.2C185.7 148.8 185.8 149.4 185.6 150.3C185.0 153.0 181.0 154.0 178.8 151.8C178.3 151.3 178.0 150.7 177.4 149.0C177.0 147.7 176.9 147.3 174.5 140.6C173.6 138.0 172.6 135.2 172.4 134.5C171.2 131.1 170.8 130.1 170.6 129.6C170.5 129.3 170.2 128.4 169.9 127.6C169.2 125.5 168.5 123.6 167.8 121.5C167.4 120.5 167.0 119.3 166.9 118.8C166.7 118.3 166.5 117.9 166.5 117.9C166.4 117.8 166.1 118.8 165.6 120.0C165.2 121.3 164.7 122.7 164.5 123.3C164.3 123.9 163.9 125.1 163.6 125.9C163.3 126.8 162.9 128.0 162.6 128.7C162.1 130.0 161.5 131.8 160.4 134.9C160.0 136.1 159.4 137.9 159.0 139.0C158.7 140.0 158.1 141.6 157.8 142.4C157.5 143.3 157.1 144.5 156.8 145.2C156.6 145.8 156.2 147.0 155.9 147.9C154.7 151.4 154.6 151.5 153.9 152.2C152.9 153.0 151.4 153.4 150.1 153.1ZM44.2 49.4C51.1 43.2 56.2 36.0 57.7 30.4C58.5 27.2 58.4 23.5 57.4 21.0C55.5 16.4 51.3 13.6 45.0 12.5C41.2 11.8 38.4 12.1 33.4 13.5C32.7 13.7 30.0 14.6 29.7 14.7C29.7 14.7 29.1 14.9 28.5 15.1C26.9 15.8 26.2 16.0 26.2 16.1C26.2 16.1 26.3 16.4 26.5 16.6C26.6 16.9 27.1 17.9 27.6 18.9C28.5 20.6 28.8 21.2 30.2 23.8C30.8 25.0 32.8 28.8 33.8 30.9C34.2 31.6 34.7 32.7 35.0 33.2C35.3 33.8 35.8 34.8 36.2 35.6C36.6 36.3 37.1 37.3 37.3 37.7C37.5 38.1 38.0 39.0 38.4 39.8C39.5 41.9 42.6 47.9 43.0 48.8C43.3 49.3 43.5 49.7 43.5 49.8C43.5 50.0 43.6 49.9 44.2 49.4Z"/></svg></div></div>
 <header class="hero">
-  <picture class="f"><img src="img/front.jpg" fetchpriority="high" alt="방스바이크 간판 아래 세워 둔 파이톤 20 전기자전거"></picture>
-  <picture><source media="(min-width:760px)" srcset="img/hero.jpg"><img src="img/hero-m.jpg" alt="나무 선반 위아래로 자전거가 진열된 방스바이크 매장 안"></picture>
+  <img src="img/front.jpg" width="1100" height="1979" fetchpriority="high" alt="방스바이크 간판 아래 세워 둔 파이톤 20 전기자전거">
   <div class="w">
-    <h1><small>수원 영통 자전거 전문점, 방스바이크</small><span>전기자전거</span><span>일반자전거</span></h1>
-    <div class="r"><div><p class="cp">구매부터 정비까지, 한 곳에서</p><p>타 매장 구매 자전거도 정비해 드립니다.</p>
-    <div class="nb"><p class="now" id="now">오전 10시에 문을 엽니다.</p><a class="b lk" href="https://blog.naver.com/bangsbike">블로그 보기</a></div></div>
-    <div class="go"><a class="b f" href="tel:070-8064-8271">전화 070-8064-8271</a><a class="b" href="#visit">찾아오는 길</a></div></div>
+    <h1><b>방스바이크</b><span>수원 영통 전기자전거 · 일반자전거</span></h1>
+    <p>구매부터 정비까지, 한 곳에서</p>
+    <div class="go"><a class="b f" href="tel:070-8064-8271">전화하기</a><a class="b" href="#stock" id="gs">지금 매장에 있는 자전거 보기</a></div>
+    <a class="dn" href="#more" aria-label="아래로 내려가기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8 8 8-8"/></svg></a>
   </div>
-</header>
+</header><div id="more"></div>
 
 <main>
 <style>
@@ -121,6 +114,7 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
 .st .out .ph{background:radial-gradient(75% 62% at 50% 50%,#f1f1f1 0,#cfcfcf 45%,#8b8b8b 100%)}.st .sl .out .ph img{filter:grayscale(1) brightness(1.1);opacity:.5}
 .st .bd{position:absolute;inset:auto 0;top:50%;translate:0 -50%;background:#2b2d33e8;color:#fff;text-align:center;font-weight:800;font-size:34px;letter-spacing:.12em;text-indent:.12em;line-height:1;padding:20px 0}
 .st .out h3,.st .out .pr{color:#a9aec0}
+.st .lv{display:inline-flex;align-items:center;gap:8px;vertical-align:middle;margin-left:8px;padding:9px 14px;border-radius:99px;background:#4be08a24;color:#8df0b4;font-size:16px;font-weight:600;letter-spacing:-.02em;line-height:1;white-space:nowrap}.st .lv::before{content:"";width:9px;height:9px;border-radius:50%;background:#4be08a}.st .hd p{margin-top:12px;color:var(--sub)}@media(max-width:759px){.st .lv{display:flex;width:max-content;margin:12px 0 0}}
 .st .w .as{color:var(--sub);font-size:15px;margin-top:14px}
 @media(min-width:760px){.st .sl.one li{flex:0 0 min(100%,1100px);display:grid;grid-template-columns:600px 1fr;column-gap:36px;align-content:center;padding:0}.st .sl.one li>:first-child{grid-row:1/9}.st .sl.one h3{font-size:34px}.st .sl.one .s{justify-self:start;align-self:start}}
 .sl h3{font-size:24px;margin-top:20px;line-height:1.25}.sl p{margin-top:8px;color:var(--sub)}
@@ -128,7 +122,7 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
 <section class="lead"><div class="w"><h2>수원에서 자전거 찾으신다면, 매장에서 직접 보고 고르세요</h2><p>전기자전거와 일반자전거를 한자리에서 비교해 보세요.</p></div></section>
 <article class="bk"><img src="img/slim-big.webp" width="777" height="1101" loading="lazy" alt="동그란 라이트와 긴 시트가 달린 검은색 퀄리스포츠 엑스트론 슬립 전기자전거">
   <div class="w"><p class="lb">이달의 추천 자전거</p><h2>엑스트론 슬립</h2><p>퀄리스포츠. 군더더기 없는 블랙 프레임, 길게 이어지는 시트. 단정하고 강렬합니다.</p></div></article>
-<section class="ln st" id="stock" aria-labelledby="t" hidden><div class="w hd"><h2 id="t">지금 매장에 있는 자전거</h2></div>
+<section class="ln st" id="stock" aria-labelledby="t" hidden><div class="w hd"><div><h2 id="t">지금 매장에 있는 자전거 <span class="lv">실시간 재고</span></h2><p>매장 재고 프로그램과 연결돼 있어서, 팔리면 저절로 품절로 바뀌어요.</p></div></div>
 <div class="ft"><div role="group" aria-label="브랜드 고르기"><span>브랜드</span></div><div role="group" aria-label="종류 고르기"><span>종류</span></div></div>
 <div class="sw"><ul class="sl" tabindex="0" aria-label="지금 매장에 있는 자전거 목록, 옆으로 넘겨 보기"></ul><div class="nv"><button type="button" data-d="-1" aria-label="매장 자전거 이전"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" data-d="1" aria-label="매장 자전거 다음"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></div><div class="w"><p class="as"></p></div></section>
 <!-- 아래 두 칸은 휠로그 재고를 못 읽을 때만 대신 보입니다 -->
@@ -227,7 +221,8 @@ footer strong{font-size:34px;letter-spacing:-.04em;font-weight:800}footer p{colo
 .soon{border-style:dashed;color:var(--sub)}
 .bar{position:fixed;inset:auto 0 0;z-index:5;display:flex;background:#0a0f24f2;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px}
 .bar .b{flex:1;min-height:50px;padding:0 8px}
-@media(max-width:759px){.hero{height:calc(100svh - 135px);min-height:560px}.top .w{height:64px}.lo{height:40px}}
+.bar{transition:transform .25s,visibility .25s}.bar.up{transform:translateY(110%);visibility:hidden}
+@media(max-width:759px){.hero{height:calc(100svh - 65px)}.top .w{height:64px}.lo{height:40px}}
 footer .lo{height:64px;margin-bottom:18px}
 @media(max-width:480px){footer .go .b{flex:1 1 100%}}
 @media(min-width:760px){.bar{display:none}footer{padding-bottom:48px}footer .w{grid-template-columns:1fr auto;align-items:end}}
@@ -278,7 +273,9 @@ document.querySelectorAll('.ln').forEach(x => {
 const k = new Date(Date.now() + 9 * 3600e3), m = k.getUTCMonth() + 1, d = k.getUTCDate(), mon = k.getUTCDay() === 1, h = k.getUTCHours();
 const winter = m >= 11 || m <= 2, nth = Math.ceil(d / 7), off = mon && (winter || nth === 2 || nth === 4), end = winter ? 19 : 20;
 document.getElementById(winter ? 'win' : 'sum').className = 'cur';
-document.getElementById('now').textContent = off ? '오늘은 휴무일입니다.' : h < 10 ? '오늘은 오전 10시에 문을 엽니다.' : h < end ? `지금 영업 중, 오후 ${end - 12}시까지` : '오늘 영업을 마쳤습니다.';
+// 첫 화면: 단추가 이미 보이는 동안 아래 고정 단추는 숨깁니다
+new IntersectionObserver(e => document.querySelector('.bar').classList.toggle('up', e[0].isIntersecting)).observe(document.querySelector('.hero .go'));
+document.getElementById('gs').addEventListener('click', e => { if (document.getElementById('stock').hidden) { e.preventDefault(); document.querySelector('.alt').scrollIntoView(); } });
 
 // 휠로그가 올린 재고와 사진 (data 폴더는 읽기만 합니다)
 const get = f => fetch(f, { cache: 'no-cache' }).then(x => x.ok ? x.json() : null).catch(() => null);
@@ -330,7 +327,7 @@ stock.then(j => {
   });
 
   const u = new Date(j.updated), as = box.querySelector('.as');
-  if (isNaN(u)) as.remove(); else { const q = new Date(+u + 9 * 3600e3), H = q.getUTCHours(); as.textContent = `${q.getUTCMonth() + 1}월 ${q.getUTCDate()}일 ${H ? (H < 12 ? '오전 ' : '오후 ') + (H % 12 || 12) : '밤 12'}시 기준`; }
+  if (isNaN(u)) as.remove(); else { const q = new Date(+u + 9 * 3600e3), H = q.getUTCHours(); as.textContent = `${q.getUTCMonth() + 1}월 ${q.getUTCDate()}일 ${H ? (H < 12 ? '오전 ' : '오후 ') + (H % 12 || 12) : '밤 12'}시${q.getUTCMinutes() ? ' ' + q.getUTCMinutes() + '분' : ''} 기준`; }
   show();
 });
 
@@ -376,12 +373,10 @@ stock.then(j => {
 get('data/site.json').then(j => {
   const P = (j && Array.isArray(j.photos) ? j.photos : []).filter(x => x && ok(x.file)).map(x => ({ n: String(x.title || '').trim(), t: String(x.title || '').replace(/\s/g, ''), f: x.file }));
   const pick = r => P.filter(x => r.test(x.t)), load = (f, go) => { const g = new Image(); g.onload = () => go(g); g.src = f; };
-  const hero = document.querySelectorAll('.hero picture');
-  const a = pick(/^첫화면/)[0]; if (a) load(a.f, g => { hero[0].classList.toggle('cv', g.naturalWidth / g.naturalHeight > .7); const i = hero[0].querySelector('img'); i.src = a.f; i.alt = '방스바이크 첫 화면 사진'; });
-  const b = pick(/^매장안/)[0]; if (b) load(b.f, () => { hero[1].querySelectorAll('source').forEach(x => x.remove()); hero[1].querySelector('img').src = b.f; });
+  const a = pick(/^첫화면/)[0]; if (a) load(a.f, () => { const i = document.querySelector('.hero>img'); i.removeAttribute('width'); i.removeAttribute('height'); i.className = 'my'; i.src = a.f; i.alt = '방스바이크 첫 화면 사진'; });
   const s = pick(/^(매장앞|매장입구|찾아오는길|간판)/)[0]; if (s) load(s.f, g => { const i = document.querySelector('.visit .p'); i.width = g.naturalWidth; i.height = g.naturalHeight; i.src = s.f; i.alt = '방스바이크 매장 앞 모습'; });
   // 자리가 정해지지 않은 사진은 「매장 둘러보기」로 모읍니다.
-  const G = P.filter(x => x !== a && x !== b && x !== s && !/^수리/.test(x.t)), gb = document.getElementById('shop');
+  const G = P.filter(x => x !== a && x !== s && !/^수리/.test(x.t)), gb = document.getElementById('shop');
   if (G.length) {
     const gu = gb.querySelector('ul');
     G.forEach(x => { const l = el('li'), i = el('img'), cap = /\.(jpe?g|png|webp)$|^(IMG|DSC|KakaoTalk|Screenshot)?[_\d-]*$/i.test(x.t) ? '' : x.n; i.loading = 'lazy'; i.alt = cap || '방스바이크 매장 사진'; i.onerror = () => { l.remove(); gb.hidden = !gu.children.length; }; i.src = x.f; l.append(i); if (cap) l.append(el('p', '', cap)); gu.append(l); });
