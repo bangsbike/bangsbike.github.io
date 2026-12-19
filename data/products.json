@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-19T08:01:54.143Z",
+ "updated": "2026-12-19T08:31:27.878Z",
  "items": [
+  {
+   "id": "m1afy99d",
+   "type": "로드",
+   "brand": "스마트",
+   "name": "밀로드",
+   "year": "2026",
+   "colors": [
+    "화이트"
+   ],
+   "price": 655000,
+   "stock": true,
+   "photo": "data/photos/m1afy99d-1qv65yh.jpg"
+  },
   {
    "id": "mw7d414",
    "type": "로드",
@@ -26,6 +39,57 @@
    "price": 770000,
    "stock": true,
    "photo": "data/photos/m9uaufx-uunn6s.jpg"
+  },
+  {
+   "id": "maeblzu",
+   "type": "로드",
+   "brand": "코난트",
+   "name": "프레져700D",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": 688000,
+   "stock": true,
+   "photo": "data/photos/maeblzu-1hwt1el.jpg"
+  },
+  {
+   "id": "m1247lz4",
+   "type": "미니벨로",
+   "brand": "스마트",
+   "name": "비숍",
+   "year": "2026",
+   "colors": [
+    "베이지"
+   ],
+   "price": 390000,
+   "stock": true,
+   "photo": "data/photos/m1247lz4-1az9avd.jpg"
+  },
+  {
+   "id": "m12tkqrf",
+   "type": "전기자전거",
+   "brand": "퀄리스포츠",
+   "name": "엑스트론 슬립",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": 1630000,
+   "stock": true,
+   "photo": "data/photos/m12tkqrf-1v5y4o6.jpg"
+  },
+  {
+   "id": "m4d078i",
+   "type": "전기자전거",
+   "brand": "퀄리스포츠",
+   "name": "엑스트론 시티",
+   "colors": [
+    "블랙"
+   ],
+   "price": 1640000,
+   "stock": true,
+   "photo": "data/photos/m4d078i-133brpw.jpg"
   },
   {
    "id": "m1fjejrp",
@@ -66,6 +130,32 @@
    "photo": "data/photos/m5h0041-1sk2a0d.jpg"
   },
   {
+   "id": "m17psxdd",
+   "type": "전기자전거",
+   "brand": "퀄리스포츠",
+   "name": "엑스트론 프로 맥스",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": 1790000,
+   "stock": true,
+   "photo": "data/photos/m17psxdd-6bx5cx.jpg"
+  },
+  {
+   "id": "m62s6s1",
+   "type": "전기자전거",
+   "brand": "퀄리스포츠",
+   "name": "엑스트론 프로 팻",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": 1790000,
+   "stock": true,
+   "photo": "data/photos/m62s6s1-1xecm0i.jpg"
+  },
+  {
    "id": "mf8mft6",
    "type": "전기자전거",
    "brand": "퀄리스포츠",
@@ -79,6 +169,45 @@
    "photo": "data/photos/mf8mft6-jdp8hu.jpg"
   },
   {
+   "id": "m1eebsww",
+   "type": "하이브리드",
+   "brand": "코난트",
+   "name": "비숑",
+   "year": "2026",
+   "colors": [
+    "베이지"
+   ],
+   "price": 324000,
+   "stock": true,
+   "photo": "data/photos/m1eebsww-1g7dg4c.jpg"
+  },
+  {
+   "id": "mlu280k",
+   "type": "MTB",
+   "brand": "코난트",
+   "name": "22D",
+   "year": "2025",
+   "colors": [
+    "화이트"
+   ],
+   "price": 397000,
+   "stock": true,
+   "photo": "data/photos/mlu280k-11cx6ms.jpg"
+  },
+  {
+   "id": "m1kdwqj3",
+   "type": "MTB",
+   "brand": "코난트",
+   "name": "24D",
+   "year": "2026",
+   "colors": [
+    "네이비"
+   ],
+   "price": 419000,
+   "stock": true,
+   "photo": "data/photos/m1kdwqj3-1aa63vg.jpg"
+  },
+  {
    "id": "m1kxpmx3",
    "type": "MTB",
    "brand": "코난트",
@@ -90,6 +219,19 @@
    "price": 360000,
    "stock": true,
    "photo": "data/photos/m1kxpmx3-1qox9o5.jpg"
+  },
+  {
+   "id": "mn9aea5",
+   "type": "MTB",
+   "brand": "코난트",
+   "name": "370D 15",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": 440000,
+   "stock": true,
+   "photo": "data/photos/mn9aea5-4wriu3.jpg"
   },
   {
    "id": "m18atx4s",
@@ -118,6 +260,44 @@
    "photo": "data/photos/m1t5ohcz-1ewixpc.jpg"
   },
   {
+   "id": "mhh49sv",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "테트라 HD 27.5",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": 535000,
+   "stock": true,
+   "photo": "data/photos/mhh49sv-1t25uls.jpg"
+  },
+  {
+   "id": "m1f0voc2",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "테트라 HD 27.5",
+   "year": "2025",
+   "colors": [
+    "모스그린"
+   ],
+   "price": 505000,
+   "stock": true,
+   "photo": "data/photos/m1f0voc2-1n4jq3q.jpg"
+  },
+  {
+   "id": "mqadw2n",
+   "type": "로드",
+   "brand": "스마트",
+   "name": "밀로드",
+   "colors": [
+    "매트블랙"
+   ],
+   "price": 655000,
+   "stock": false,
+   "photo": "data/photos/mqadw2n-1h8cnm1.jpg"
+  },
+  {
    "id": "mx7ytwk",
    "type": "미니벨로",
    "brand": "산타자",
@@ -128,6 +308,32 @@
    "price": 470000,
    "stock": false,
    "photo": "data/photos/mx7ytwk-1kgmwct.jpg"
+  },
+  {
+   "id": "m1999esw",
+   "type": "전기자전거",
+   "brand": "퀄리스포츠",
+   "name": "엑스트론 프로미니",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": 1390000,
+   "stock": false,
+   "photo": "data/photos/m1999esw-vg88rk.jpg"
+  },
+  {
+   "id": "mcs3rap",
+   "type": "전기자전거",
+   "brand": "퀄리스포츠",
+   "name": "엑스트론 프로미니 맥스",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": 1490000,
+   "stock": false,
+   "photo": "data/photos/mcs3rap-1s9rzhf.jpg"
   },
   {
    "id": "murlrdo",
