@@ -61,7 +61,7 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 .hero .cp{margin-top:22px;font-size:clamp(21px,2.3vw,30px);font-weight:600;letter-spacing:-.03em;color:#fff}
 .hero .now{margin-top:6px;color:#fff;font-weight:600}
 .hero .lk{min-height:44px;padding:0 20px;margin-top:16px;font-size:16px}
-.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 @media(min-width:760px){.hero h1 span{font-size:min(15vw,23svh,190px)}.hero .r{display:flex;justify-content:space-between;align-items:end;gap:32px}}
 @media(max-width:759px){.hero .go{display:none}.hero .f img{object-fit:contain;object-position:top;animation:none}.hero::after{background:linear-gradient(0deg,#0a0f24 12%,#0a0f24d9 30%,#0a0f2470 42%,#0a0f2400 54%)}.hero .w{padding-bottom:22px}.hero h1 small{font-size:18px;margin-bottom:8px}.hero h1 span{font-size:13.6vw}.hero .cp{margin-top:14px;font-size:20px}.hero p{margin-top:4px;font-size:16px}.hero .nb{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}.hero .nb .now{margin:0}.hero .lk{margin:0;min-height:44px;padding:0 16px;font-size:15px;flex:none}}
 .hero .f.cv img{object-fit:cover!important;object-position:50% 40%!important;-webkit-mask:none!important;mask:none!important}
@@ -83,23 +83,30 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 <main>
 <style>
 .lead{padding-block:96px 40px}.lead p{margin-top:18px;color:var(--sub);font-size:19px;max-width:34em}
-.bk{position:relative;min-height:min(100svh,920px);display:grid;align-items:end;overflow:hidden;isolation:isolate;padding-bottom:56px;background:radial-gradient(60% 41% at 50% 42%,#f3d29b 0,#b08344 34%,#35284c 68%,#0a0f24 100%)}
+.bk{position:relative;min-height:min(100svh,920px);display:grid;align-items:end;overflow:hidden;isolation:isolate;padding-bottom:56px;background:radial-gradient(60% 41% at 50% 42%,#f2f4ff 0,#96a4e0 36%,#2b3a85 70%,#0a0f24 100%)}
 .bk img{position:absolute;left:50%;top:5%;height:66%;width:auto;max-width:94vw;object-fit:contain;translate:-50% 0;filter:drop-shadow(0 30px 24px #0009);transition:transform 1.1s cubic-bezier(.16,.8,.24,1),opacity .7s}
 .js .bk:not(.on) img{transform:translate(22%,-7%) scale(.86);opacity:0}
 .bk h2{font-size:clamp(44px,8vw,104px)}.bk p{margin-top:12px;font-size:18px;color:#eceef7;max-width:24em}
-.bk .w{position:relative}
-@media(min-width:900px){.bk{background:radial-gradient(38% 46% at 68% 47%,#f3d29b 0,#b08344 34%,#35284c 70%,#0a0f24 100%)}.bk img{height:90%;top:5%;left:68%;max-width:56vw}.bk h2{max-width:5em}}
+.bk .w{position:relative}.bk .lb{margin:0 0 10px;color:#fff;font-size:clamp(19px,2vw,26px);font-weight:600;letter-spacing:-.03em}.bk .pr{color:var(--gold);font-size:26px;font-weight:800}
+.bk.pk>img{height:auto;width:min(94vw,620px);top:42%;translate:-50% -50%;filter:brightness(1.08);mix-blend-mode:multiply}
+@media(min-width:900px){.bk.pk>img{width:min(58vw,860px);height:auto;top:47%;translate:-50% -50%}}
+@media(min-width:900px){.bk{background:radial-gradient(38% 46% at 68% 47%,#f2f4ff 0,#96a4e0 36%,#2b3a85 72%,#0a0f24 100%)}.bk img{height:90%;top:5%;left:68%;max-width:56vw}.bk h2{max-width:5em}}
 .ln{padding-block:80px 8px}.ln[hidden]{display:none}
 .hd{display:flex;justify-content:space-between;align-items:end;gap:20px}.hd h2{font-size:clamp(34px,5vw,60px)}
-.nv{display:flex;gap:8px;flex:none}.nv[hidden]{display:none}.nv button{flex:none;width:48px;height:48px;border-radius:50%;border:1.5px solid #ffffff60;background:none;color:#fff;font:400 26px/1 sans-serif;padding:0 0 4px;cursor:pointer}
+.sw{position:relative;--h:min(104vw,500px);margin-top:28px}.sw .sl{margin-top:0}
+.nv button{position:absolute;z-index:2;top:calc(var(--h)/2 - 32px);width:64px;height:64px;border-radius:50%;border:0;background:#fffffff2;color:#0a0f24;box-shadow:0 6px 24px #0007;padding:0;display:grid;place-items:center;cursor:pointer;transition:opacity .2s}
+.nv button:first-child{left:max(10px,calc(50vw - 640px))}.nv button:last-child{right:max(10px,calc(50vw - 640px))}
+.nv button:disabled{opacity:0;pointer-events:none}.nv svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.nv[hidden]{display:none}@media(max-width:759px){.nv button{width:48px;height:48px;top:calc(var(--h)/2 - 24px)}.nv svg{width:24px;height:24px}}
+.sl{cursor:grab}.sl.drag{cursor:grabbing;scroll-snap-type:none;user-select:none}.sl img{-webkit-user-drag:none;user-select:none}
 .sl{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:28px;padding-inline:max(20px,calc(50vw - 600px));scroll-padding-inline:max(20px,calc(50vw - 600px));scrollbar-width:none}
 .sl::-webkit-scrollbar{display:none}
 .sl li{flex:0 0 min(80vw,400px);scroll-snap-align:start;padding-bottom:22px}
 .sl li img{width:100%;height:min(104vw,500px);object-fit:contain;padding:26px 18px;background:radial-gradient(70% 56% at 50% 46%,#8f9cd6 0,#4655a0 42%,#18214f 100%)}
 .sl .g img{background:radial-gradient(70% 56% at 50% 46%,#f0cf96 0,#a97b3d 42%,#2e2346 100%)}
 .st .sl li{flex-basis:min(86vw,600px)}
-.st .ph{position:relative;display:block;height:min(82vw,500px);overflow:hidden;isolation:isolate;background:radial-gradient(75% 62% at 50% 50%,#fff 0,#dfe5ff 34%,#8d9ad8 74%,#3c4a96 100%)}
-.st li:nth-child(odd) .ph{background:radial-gradient(75% 62% at 50% 50%,#fffaf0 0,#fbe3b8 34%,#d9a95f 74%,#7d5526 100%)}
+.st .ph{position:relative;display:block;height:min(82vw,500px);overflow:hidden;isolation:isolate;background:radial-gradient(75% 62% at 50% 50%,#fff 0,#e3e8fb 34%,#98a5dc 72%,#46549f 100%)}
+.st .sw{--h:min(82vw,500px)}.gl .sw{--h:min(63vw,420px)}
 .st .ph::after{content:"";position:absolute;inset:auto 14% 12%;height:7%;z-index:-1;border-radius:50%;background:#0003;filter:blur(14px)}
 .st .sl .ph img{width:100%;height:100%;object-fit:contain;padding:10px 4%;background:none;mix-blend-mode:multiply;filter:brightness(1.1)}
 .st .sl h3{font-size:clamp(26px,2.4vw,32px)}
@@ -107,24 +114,26 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 .ft{display:grid;gap:10px;margin-top:22px}.ft div{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-inline:max(20px,calc(50vw - 600px))}.ft div::-webkit-scrollbar{display:none}
 .ft button{flex:none;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid #ffffff50;background:none;color:var(--ink);font:600 16px/1 inherit;font-family:inherit;cursor:pointer}
 .ft span{flex:none;align-self:center;width:46px;color:var(--sub);font-size:14px}
-.ft button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1a1405}.ft button:disabled{opacity:.35;cursor:default}
+.ft button[aria-pressed=true]{background:#fff;border-color:#fff;color:#0a0f24}@media(min-width:760px){.ft div{flex-wrap:wrap}}.ft button:disabled{opacity:.35;cursor:default}
 .gl .sl li{flex-basis:min(84vw,560px)}.gl .sl li img{height:auto;aspect-ratio:4/3;object-fit:cover;padding:0;background:var(--up)}.gl .sl p{margin-top:12px}
-.st .k{color:var(--sub);margin-top:4px}.st .pr{color:var(--ink);font-size:21px;font-weight:600;margin-top:10px}
-.st .s{display:inline-block;margin-top:12px;padding:3px 14px;border-radius:99px;background:var(--gold);color:#1a1405;font-weight:600;font-size:15px}
-.st .out .s{background:none;border:1.5px solid #ffffff60;color:var(--sub)}.st .out .ph{filter:saturate(.3) brightness(.72)}
+.st .k{color:var(--sub);margin-top:4px}.st .pr{color:var(--gold);font-size:21px;font-weight:600;margin-top:10px}
+.st .s{display:inline-block;margin-top:12px;padding:3px 14px;border-radius:99px;background:#dfe5ff;color:#0f1a4a;font-weight:600;font-size:15px}
+.st .out .ph{background:radial-gradient(75% 62% at 50% 50%,#f1f1f1 0,#cfcfcf 45%,#8b8b8b 100%)}.st .sl .out .ph img{filter:grayscale(1) brightness(1.1);opacity:.5}
+.st .bd{position:absolute;inset:auto 0;top:50%;translate:0 -50%;background:#2b2d33e8;color:#fff;text-align:center;font-weight:800;font-size:34px;letter-spacing:.12em;text-indent:.12em;line-height:1;padding:20px 0}
+.st .out h3,.st .out .pr{color:#a9aec0}
 .st .w .as{color:var(--sub);font-size:15px;margin-top:14px}
 @media(min-width:760px){.st .sl.one li{flex:0 0 min(100%,1100px);display:grid;grid-template-columns:600px 1fr;column-gap:36px;align-content:center;padding:0}.st .sl.one li>:first-child{grid-row:1/9}.st .sl.one h3{font-size:34px}.st .sl.one .s{justify-self:start;align-self:start}}
 .sl h3{font-size:24px;margin-top:20px;line-height:1.25}.sl p{margin-top:8px;color:var(--sub)}
 </style>
 <section class="lead"><div class="w"><h2>수원에서 자전거 찾으신다면, 매장에서 직접 보고 고르세요</h2><p>전기자전거와 일반자전거를 한자리에서 비교해 보세요.</p></div></section>
 <article class="bk"><img src="img/slim-big.webp" width="777" height="1101" loading="lazy" alt="동그란 라이트와 긴 시트가 달린 검은색 퀄리스포츠 엑스트론 슬립 전기자전거">
-  <div class="w"><h2>엑스트론 슬립</h2><p>퀄리스포츠. 군더더기 없는 블랙 프레임, 길게 이어지는 시트. 단정하고 강렬합니다.</p></div></article>
-<section class="ln st" id="stock" aria-labelledby="t" hidden><div class="w hd"><h2 id="t">지금 매장에 있는 자전거</h2><div class="nv"><button type="button" data-d="-1" aria-label="매장 자전거 이전">‹</button><button type="button" data-d="1" aria-label="매장 자전거 다음">›</button></div></div>
+  <div class="w"><p class="lb">이달의 추천 자전거</p><h2>엑스트론 슬립</h2><p>퀄리스포츠. 군더더기 없는 블랙 프레임, 길게 이어지는 시트. 단정하고 강렬합니다.</p></div></article>
+<section class="ln st" id="stock" aria-labelledby="t" hidden><div class="w hd"><h2 id="t">지금 매장에 있는 자전거</h2></div>
 <div class="ft"><div role="group" aria-label="브랜드 고르기"><span>브랜드</span></div><div role="group" aria-label="종류 고르기"><span>종류</span></div></div>
-<ul class="sl" tabindex="0" aria-label="지금 매장에 있는 자전거 목록, 옆으로 넘겨 보기"></ul><div class="w"><p class="as"></p></div></section>
+<div class="sw"><ul class="sl" tabindex="0" aria-label="지금 매장에 있는 자전거 목록, 옆으로 넘겨 보기"></ul><div class="nv"><button type="button" data-d="-1" aria-label="매장 자전거 이전"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" data-d="1" aria-label="매장 자전거 다음"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></div><div class="w"><p class="as"></p></div></section>
 <!-- 아래 두 칸은 휠로그 재고를 못 읽을 때만 대신 보입니다 -->
-<section class="ln alt" aria-labelledby="e" hidden><div class="w hd"><h2 id="e">전기자전거</h2><div class="nv"><button type="button" data-d="-1" aria-label="전기자전거 이전">‹</button><button type="button" data-d="1" aria-label="전기자전거 다음">›</button></div></div>
-<ul class="sl" tabindex="0" aria-label="전기자전거 목록, 옆으로 넘겨 보기">
+<section class="ln alt" aria-labelledby="e" hidden><div class="w hd"><h2 id="e">전기자전거</h2></div>
+<div class="sw"><ul class="sl" tabindex="0" aria-label="전기자전거 목록, 옆으로 넘겨 보기">
 <li class="g"><img src="img/python.webp" width="740" height="900" loading="lazy" alt="동그란 큰 라이트와 갈색 옆면 타이어를 단 검은색 파이톤 20 전기자전거"><h3>파이톤 20</h3><p>클래식한 원형 라이트와 묵직한 브라운 타이어. 세워 두기만 해도 시선을 끕니다.</p></li>
 <li class=""><img src="img/kodiak2.webp" width="663" height="900" loading="lazy" alt="갈색 손잡이와 갈색 옆면 타이어를 단 알톤 코디악 전기자전거"><h3>알톤 코디악</h3><p>브라운 그립과 두툼한 타이어가 어우러진, 존재감 있는 전기자전거입니다.</p></li>
 <li class="g"><img src="img/almata.webp" width="760" height="889" loading="lazy" alt="큰 바구니와 짐받이가 달린 검은색 알마타 247 전기자전거"><h3>알마타 247</h3><p>넉넉한 바구니와 짐받이, 편하게 타고 내리는 낮은 프레임.</p></li>
@@ -133,14 +142,14 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 <li class=""><img src="img/city.webp" width="745" height="900" loading="lazy" alt="짐받이가 달린 검은색 전기자전거"><h3>퀄리스포츠 엑스트론 시티</h3><p>매일의 이동에 어울리는 담백한 디자인. 짐받이가 있어 실용적입니다.</p></li>
 <li class="g"><img src="img/mini.webp" width="558" height="821" loading="lazy" alt="회색 접이식 전기자전거"><h3>퀄리스포츠 엑스트론 프로 미니</h3><p>작은 바퀴와 접히는 프레임. 보관 공간이 고민이라면 추천합니다.</p></li>
 <li class=""><img src="img/flex.webp" width="760" height="867" loading="lazy" alt="프레임이 낮고 타이어가 두꺼운 검은색 전기자전거"><h3>모두스포츠 플렉스</h3><p>타고 내리기 편한 낮은 프레임에 넉넉한 팻타이어를 더했습니다.</p></li>
-</ul></section>
-<section class="ln alt" aria-labelledby="n" hidden><div class="w hd"><h2 id="n">일반자전거</h2><div class="nv"><button type="button" data-d="-1" aria-label="일반자전거 이전">‹</button><button type="button" data-d="1" aria-label="일반자전거 다음">›</button></div></div>
-<ul class="sl" tabindex="0" aria-label="일반자전거 목록, 옆으로 넘겨 보기">
+</ul><div class="nv"><button type="button" data-d="-1" aria-label="전기자전거 이전"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" data-d="1" aria-label="전기자전거 다음"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></div></section>
+<section class="ln alt" aria-labelledby="n" hidden><div class="w hd"><h2 id="n">일반자전거</h2></div>
+<div class="sw"><ul class="sl" tabindex="0" aria-label="일반자전거 목록, 옆으로 넘겨 보기">
 <li class="g"><img src="img/magenta.webp" width="677" height="900" loading="lazy" alt="흰 MAGENTA 글씨가 있는 검은색 산악형 자전거"><h3>마젠타 산악형</h3><p>블랙 프레임에 또렷한 화이트 로고. 선이 굵은 산악형 자전거입니다.</p></li>
 <li class=""><img src="img/jarvis.webp" width="760" height="809" loading="lazy" alt="초록 포인트가 있는 검은색 자비스 로드 자전거"><h3>자비스 로드</h3><p>얇은 타이어와 날렵한 프레임. 경쾌하게 달리는 즐거움을 느껴 보세요.</p></li>
 <li class="g"><img src="img/hybrid.webp" width="760" height="794" loading="lazy" alt="흰 ALTON 글씨가 있는 검은색 알톤 자전거"><h3>알톤 하이브리드</h3><p>출퇴근부터 주말 산책까지, 부담 없이 타기 좋은 자전거입니다.</p></li>
 <li class=""><img src="img/conant2.webp" width="710" height="900" loading="lazy" alt="보라빛이 도는 검은색 코난트 산악형 자전거"><h3>코난트 산악형</h3><p>빛에 따라 보랏빛이 감도는 프레임. 은근한 색이 매력입니다.</p></li>
-</ul></section>
+</ul><div class="nv"><button type="button" data-d="-1" aria-label="일반자전거 이전"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" data-d="1" aria-label="일반자전거 다음"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></div></section>
 
 <style>
 .br{padding-block:88px;overflow:hidden}
@@ -151,8 +160,12 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 @keyframes go{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.run{width:auto}.run ul{flex:1;flex-wrap:wrap;padding-inline:20px}.run [aria-hidden]{display:none}}
 </style>
-<section class="br"><div class="w"><h2>취급 브랜드</h2><h3>전기자전거</h3></div><div class="run "><ul><li>퀄리스포츠</li><li>알톤</li><li>볼트몬스터</li><li>SMD바이크</li><li>모두스포츠</li><li>레이윙</li><li>AU테크</li><li>마이벨로</li></ul><ul aria-hidden="true"><li>퀄리스포츠</li><li>알톤</li><li>볼트몬스터</li><li>SMD바이크</li><li>모두스포츠</li><li>레이윙</li><li>AU테크</li><li>마이벨로</li></ul></div><div class="w"><h3>일반자전거</h3></div><div class="run rev"><ul><li>알톤</li><li>코난트</li><li>스마트</li><li>산타자</li><li aria-hidden=true>알톤</li><li aria-hidden=true>코난트</li><li aria-hidden=true>스마트</li><li aria-hidden=true>산타자</li><li aria-hidden=true>알톤</li><li aria-hidden=true>코난트</li><li aria-hidden=true>스마트</li><li aria-hidden=true>산타자</li></ul><ul aria-hidden="true"><li>알톤</li><li>코난트</li><li>스마트</li><li>산타자</li><li>알톤</li><li>코난트</li><li>스마트</li><li>산타자</li><li>알톤</li><li>코난트</li><li>스마트</li><li>산타자</li></ul></div>
-<div class="w"><p style="margin-top:32px;color:var(--sub)">찾으시는 모델이 있다면 전화 주세요. 재고를 바로 확인해 드립니다.</p></div></section>
+<style>
+.ord{padding-block:72px 0}.ord .w>div{border:1.5px solid #ffffff38;padding:34px 24px;display:grid;gap:22px;align-items:center}
+.ord h2{font-size:clamp(28px,3.4vw,44px)}.ord p{margin-top:10px;color:var(--sub)}@media(min-width:760px){.ord .w>div{grid-template-columns:1fr auto;padding:44px}}
+</style>
+<section class="ord"><div class="w"><div><div><h2>찾는 자전거가 없으신가요?</h2><p>원하시는 모델을 말씀해 주시면 주문해 드립니다.</p></div><a class="b f" href="tel:070-8064-8271">주문 문의 070-8064-8271</a></div></div></section>
+<section class="br"><div class="w"><h2>취급 브랜드</h2><h3>전기자전거</h3></div><div class="run "><ul><li>퀄리스포츠</li><li>알톤</li><li>볼트몬스터</li><li>SMD바이크</li><li>모두스포츠</li><li>레이윙</li><li>AU테크</li><li>마이벨로</li></ul><ul aria-hidden="true"><li>퀄리스포츠</li><li>알톤</li><li>볼트몬스터</li><li>SMD바이크</li><li>모두스포츠</li><li>레이윙</li><li>AU테크</li><li>마이벨로</li></ul></div><div class="w"><h3>일반자전거</h3></div><div class="run rev"><ul><li>알톤</li><li>코난트</li><li>스마트</li><li>산타자</li><li aria-hidden=true>알톤</li><li aria-hidden=true>코난트</li><li aria-hidden=true>스마트</li><li aria-hidden=true>산타자</li><li aria-hidden=true>알톤</li><li aria-hidden=true>코난트</li><li aria-hidden=true>스마트</li><li aria-hidden=true>산타자</li></ul><ul aria-hidden="true"><li>알톤</li><li>코난트</li><li>스마트</li><li>산타자</li><li>알톤</li><li>코난트</li><li>스마트</li><li>산타자</li><li>알톤</li><li>코난트</li><li>스마트</li><li>산타자</li></ul></div></section>
 
 <style>
 .fix{background:var(--up);margin-top:72px;padding-block:88px}
@@ -164,7 +177,8 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 .fix dl{display:grid;gap:22px;margin:52px 0 32px}.fix dt{font-weight:600;font-size:21px}.fix dd{margin:4px 0 0;color:var(--sub)}
 @media(min-width:760px){.fix ol{grid-template-columns:repeat(4,1fr);gap:20px}.fix dl{grid-template-columns:repeat(3,1fr);gap:32px}}
 .vch{background:var(--red);padding-block:84px}
-.vch h2{font-size:clamp(50px,12vw,160px);letter-spacing:-.055em;line-height:1.04}.vch p{font-size:20px;margin-top:20px;font-weight:600}
+.vch h2{font-size:clamp(50px,12vw,160px);letter-spacing:-.055em;line-height:1.04}#deal{margin-top:56px;padding-top:40px;border-top:2px solid #ffffff55}#deal h3{font-size:clamp(30px,4.4vw,56px)}#deal ul{margin-top:18px;display:grid;gap:8px;font-size:20px;font-weight:600}#deal .un{font-size:16px;font-weight:400;margin-top:16px}#deal .b{margin-top:24px;background:#fff;color:#8f211d;border-color:#fff}
+.vch p{font-size:20px;margin-top:20px;font-weight:600}
 </style>
 <section class="fix" id="repair"><div class="w">
   <h2>영통 자전거 수리,<br>어느 브랜드든 믿고 맡기세요</h2>
@@ -179,7 +193,7 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
   <div><dt>타 매장 구매 자전거도</dt><dd>전기자전거 수리와 일반자전거 수리 모두 가능합니다.</dd></div>
   <div><dt>방문 전 전화 한 통</dt><dd>필요한 부품이 있는지 미리 확인해 드립니다.</dd></div></dl>
   <a class="b f" href="tel:070-8064-8271">수리 문의 070-8064-8271</a></div></section>
-<section class="vch"><div class="w"><h2>온누리상품권 사용 가능</h2><p>매장에서 결제하실 때 말씀해 주세요.</p></div></section>
+<section class="vch"><div class="w"><h2>온누리상품권 사용 가능</h2><p>매장에서 결제하실 때 말씀해 주세요.</p><div id="deal" hidden></div></div></section>
 
 <style>
 .visit{padding-block:96px 72px}
@@ -195,8 +209,8 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 @media(min-width:860px){.visit .g{grid-template-columns:1fr auto;gap:64px}.visit .p{align-self:start;width:auto;height:min(96vh,1000px);max-width:46vw;object-fit:cover;margin:0}}
 @media(max-width:859px){.visit{padding-bottom:0}}
 </style>
-<section class="ln gl" id="shop" aria-labelledby="g" hidden><div class="w hd"><h2 id="g">매장 둘러보기</h2><div class="nv"><button type="button" data-d="-1" aria-label="매장 사진 이전">‹</button><button type="button" data-d="1" aria-label="매장 사진 다음">›</button></div></div>
-<ul class="sl" tabindex="0" aria-label="매장 사진, 옆으로 넘겨 보기"></ul></section>
+<section class="ln gl" id="shop" aria-labelledby="g" hidden><div class="w hd"><h2 id="g">매장 둘러보기</h2></div>
+<div class="sw"><ul class="sl" tabindex="0" aria-label="매장 사진, 옆으로 넘겨 보기"></ul><div class="nv"><button type="button" data-d="-1" aria-label="매장 사진 이전"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" data-d="1" aria-label="매장 사진 다음"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></div></section>
 <section class="visit" id="visit"><div class="w"><h2>찾아오는 길</h2><div class="g"><div>
   <address>경기도 수원시 영통구 태장로 81, 101-1호</address><p class="n">빨간 「알톤스포츠 신영통점」 간판을 찾아 주세요.</p>
   <div class="maps"><a class="b" href="https://map.naver.com/p/search/%EC%95%8C%ED%86%A4%EC%9E%90%EC%A0%84%EA%B1%B0%20%EB%B0%A9%EC%8A%A4%EB%B0%94%EC%9D%B4%ED%81%AC">네이버 지도</a><a class="b" href="https://map.kakao.com/?q=%EC%88%98%EC%9B%90%20%EB%B0%A9%EC%8A%A4%EB%B0%94%EC%9D%B4%ED%81%AC">카카오맵</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%88%98%EC%9B%90%20%EB%B0%A9%EC%8A%A4%EB%B0%94%EC%9D%B4%ED%81%AC">구글 지도</a></div>
@@ -219,7 +233,7 @@ footer .lo{height:64px;margin-bottom:18px}
 @media(min-width:760px){.bar{display:none}footer{padding-bottom:48px}footer .w{grid-template-columns:1fr auto;align-items:end}}
 </style>
 <footer><div class="w"><div><svg class="lo" viewBox="0 0 400 203.2" role="img" aria-label="방스바이크 로고"><use href=#lg /></svg><strong>방스바이크</strong><p>경기도 수원시 영통구 태장로 81, 101-1호<br>070-8064-8271</p></div>
-<div class="go" style="margin:0"><a class="b" href="https://map.naver.com/p/search/%EC%95%8C%ED%86%A4%EC%9E%90%EC%A0%84%EA%B1%B0%20%EB%B0%A9%EC%8A%A4%EB%B0%94%EC%9D%B4%ED%81%AC">네이버 리뷰 보기</a><a class="b" href="https://blog.naver.com/bangsbike">블로그 보기</a><span class="b soon" id="store">스마트스토어 준비 중</span></div></div></footer>
+<div class="go" style="margin:0"><a class="b" href="https://map.naver.com/p/search/%EC%95%8C%ED%86%A4%EC%9E%90%EC%A0%84%EA%B1%B0%20%EB%B0%A9%EC%8A%A4%EB%B0%94%EC%9D%B4%ED%81%AC">네이버 리뷰 보기</a><a class="b" href="https://search.google.com/local/writereview?placeid=ChIJ6T8j3FZFezUR5kJNEJse6gI">구글 후기 남기기</a><a class="b" href="https://blog.naver.com/bangsbike">블로그 보기</a><span class="b soon" id="store">스마트스토어 준비 중</span></div></div></footer>
 <nav class="bar" aria-label="바로 연락"><a class="b f" href="tel:070-8064-8271">전화하기</a><a class="b" href="#visit">찾아오는 길</a></nav>
 
 <script>
@@ -235,11 +249,30 @@ if ('IntersectionObserver' in window) {
   document.querySelectorAll('.bk').forEach(x => io.observe(x));
 }
 
-// 자전거 옆으로 넘기기
-document.querySelectorAll('.ln').forEach(x => { const l = x.querySelector('.sl'), go = d => l.scrollBy({ left: d * (l.children[0].offsetWidth + 16), behavior: 'smooth' });
-  x.querySelectorAll('button').forEach(b => b.addEventListener('click', () => go(+b.dataset.d)));
-  const fit = () => { x.querySelector('.nv').hidden = l.scrollWidth <= l.clientWidth + 2; }; fit(); addEventListener('resize', fit);
-  l.addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); go(d); } }); });
+// 자전거 옆으로 넘기기: 화살표, 마우스로 끌기, 손가락, 키보드
+document.querySelectorAll('.ln').forEach(x => {
+  const l = x.querySelector('.sl'), nv = x.querySelector('.nv'), [pv, nx] = nv.children;
+  const step = () => { const c = [...l.children].find(e => !e.hidden); return c ? c.offsetWidth + 16 : 400; };
+  const go = d => l.scrollBy({ left: d * step(), behavior: 'smooth' });
+  pv.addEventListener('click', () => go(-1)); nx.addEventListener('click', () => go(1));
+  const fit = () => { const m = l.scrollWidth - l.clientWidth; nv.hidden = m <= 2; pv.disabled = l.scrollLeft < 8; nx.disabled = l.scrollLeft > m - 8; };
+  fit(); addEventListener('resize', fit); l.addEventListener('scroll', fit, { passive: true });
+  l.addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); go(d); } });
+  let sx = 0, sl = 0, down = false, mv = false, v = 0, px = 0;
+  l.addEventListener('dragstart', e => e.preventDefault());
+  l.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse' || e.button) return; down = true; mv = false; v = 0; sx = px = e.clientX; sl = l.scrollLeft; });
+  l.addEventListener('pointermove', e => {
+    if (!down) return; const d = e.clientX - sx;
+    if (!mv && Math.abs(d) > 6) { mv = true; l.classList.add('drag'); l.setPointerCapture(e.pointerId); }
+    if (mv) { l.scrollLeft = sl - d; v = e.clientX - px; px = e.clientX; }
+  });
+  const up = () => {
+    if (!down) return; down = false; if (!mv) return;
+    const w = step(), at = l.scrollLeft / w, to = Math.abs(v) > 4 ? (v < 0 ? Math.ceil(at) : Math.floor(at)) : Math.round(at);
+    l.scrollTo({ left: to * w, behavior: 'smooth' }); setTimeout(() => l.classList.remove('drag'), 450);
+  };
+  l.addEventListener('pointerup', up); l.addEventListener('pointercancel', up);
+});
 
 // 한국 시간으로 오늘 영업 안내
 const k = new Date(Date.now() + 9 * 3600e3), m = k.getUTCMonth() + 1, d = k.getUTCDate(), mon = k.getUTCDay() === 1, h = k.getUTCHours();
@@ -262,7 +295,8 @@ const title = (i, old) => {
   return b && !t.startsWith(b) ? `${b} ${t}`.trim() : t;
 };
 
-get('data/products.json').then(j => {
+const stock = get('data/products.json'), month = get('data/month.json');
+stock.then(j => {
   const all = (j && Array.isArray(j.items) ? j.items : []).filter(Boolean), old = !all.some(i => 'year' in i);
   const L = all.filter(i => i.name && ok(i.photo) && !/아동|어린이|주니어|유아/.test(i.type || ''));
   const alt = () => { document.querySelectorAll('.alt').forEach(x => { x.hidden = false; }); dispatchEvent(new Event('resize')); };
@@ -281,11 +315,11 @@ get('data/products.json').then(j => {
     const li = el('li', i.stock ? '' : 'out'), t = title(i, old), row = { li, type: String(i.type || '').trim(), brand: String(i.brand || '').trim() };
     const g = el('img'); g.loading = 'lazy'; g.alt = t; g.width = 400; g.height = 300; g.src = i.photo;
     g.onerror = () => { li.remove(); R.splice(R.indexOf(row), 1); show(); };
-    const ph = el('div', 'ph'); ph.append(g); li.append(ph, el('h3', '', t));
+    const ph = el('div', 'ph'); ph.append(g); if (!i.stock) ph.append(el('div', 'bd', '품절')); li.append(ph, el('h3', '', t));
     const y = /^\d{4}$/.test(String(i.year || '')) ? i.year + '년식' : '', c = Array.isArray(i.colors) ? i.colors.filter(Boolean).join(', ') : '';
     const k = [row.type, y, c].filter(Boolean).join(', '); if (k) li.append(el('p', 'k', k));
     li.append(el('p', 'pr', typeof i.price === 'number' && i.price > 0 ? i.price.toLocaleString('ko-KR') + '원' + (i.price_from ? '부터' : '') : '가격 문의'));
-    li.append(el('span', 's', i.stock ? '매장에 있어요' : '품절')); ul.append(li); R.push(row);
+    if (i.stock) li.append(el('span', 's', '매장에 있어요')); ul.append(li); R.push(row);
   });
 
   box.querySelectorAll('.ft div').forEach((d, n) => {
@@ -298,6 +332,45 @@ get('data/products.json').then(j => {
   const u = new Date(j.updated), as = box.querySelector('.as');
   if (isNaN(u)) as.remove(); else { const q = new Date(+u + 9 * 3600e3), H = q.getUTCHours(); as.textContent = `${q.getUTCMonth() + 1}월 ${q.getUTCDate()}일 ${H ? (H < 12 ? '오전 ' : '오후 ') + (H % 12 || 12) : '밤 12'}시 기준`; }
   show();
+});
+
+// 이달의 추천 자전거 (휠로그가 data/month.json 에 고른 자전거 번호를 올립니다. 품절이면 원래 사진 그대로)
+Promise.all([stock, month]).then(([j, m]) => {
+  const it = (j && Array.isArray(j.items) ? j.items : []).filter(Boolean), p = m && m.pick;
+  const i = p && it.find(x => x.id === p.id && x.stock && ok(x.photo)); if (!i) return;
+  const g = new Image(); g.alt = title(i, !it.some(x => 'year' in x));
+  g.onload = () => {
+    const k = document.querySelector('.bk'), w = k.querySelector('.w'); k.classList.add('pk'); k.querySelector('img').replaceWith(g);
+    w.replaceChildren(el('p', 'lb', String(p.label || '이달의 추천 자전거')), el('h2', '', g.alt));
+    if (p.text) w.append(el('p', '', String(p.text)));
+    if (typeof i.price === 'number' && i.price > 0) w.append(el('p', 'pr', i.price.toLocaleString('ko-KR') + '원' + (i.price_from ? '부터' : '')));
+  };
+  g.src = i.photo;
+});
+
+// 이달의 결제 할인 (끝나는 날이 지나면 저절로 사라집니다)
+month.then(m => {
+  const d = m && m.deal, L = d && Array.isArray(d.lines) ? d.lines.map(x => String(x || '').trim()).filter(Boolean) : [];
+  if (!L.length) return;
+  const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10), un = /^\d{4}-\d\d-\d\d$/.test(d.until || '') ? d.until : '';
+  if (un && un < day) return;
+  const b = document.getElementById('deal'), u = el('ul'); L.forEach(x => u.append(el('li', '', x)));
+  b.append(el('h3', '', String(d.title || '이달의 결제 할인')), u);
+  if (un) b.append(el('p', 'un', `${+un.slice(5, 7)}월 ${+un.slice(8)}일까지`));
+  if (/^https:\/\/((m\.)?blog\.naver\.com|bangsbike\.com)\//.test(d.url || '')) { const a = el('a', 'b', '자세히 보기'); a.href = d.url; b.append(a); }
+  b.hidden = false;
+});
+
+// 흘러가는 취급 브랜드: 휠로그에 새 브랜드가 올라오면 저절로 더합니다
+stock.then(j => {
+  const it = (j && Array.isArray(j.items) ? j.items : []).filter(i => i && i.brand && ok(i.photo));
+  document.querySelectorAll('.run').forEach((r, n) => {
+    const A = [...new Set([...r.children[0].children].map(x => x.textContent))], k = A.length;
+    it.forEach(i => { const b = String(i.brand).trim(); if ((i.type === '전기자전거') === !n && !A.includes(b)) A.push(b); });
+    if (A.length === k) return;
+    const t = Math.max(1, Math.ceil(8 / A.length));
+    [...r.children].forEach(u => { u.replaceChildren(); for (let c = 0; c < t; c++) A.forEach(b => { const l = el('li', '', b); if (c) l.setAttribute('aria-hidden', 'true'); u.append(l); }); });
+  });
 });
 
 get('data/site.json').then(j => {
