@@ -97,7 +97,12 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 .sl li{flex:0 0 min(80vw,400px);scroll-snap-align:start;padding-bottom:22px}
 .sl li img{width:100%;height:min(104vw,500px);object-fit:contain;padding:26px 18px;background:radial-gradient(70% 56% at 50% 46%,#8f9cd6 0,#4655a0 42%,#18214f 100%)}
 .sl .g img{background:radial-gradient(70% 56% at 50% 46%,#f0cf96 0,#a97b3d 42%,#2e2346 100%)}
-.st .sl li img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;padding:20px;background:#fff}
+.st .sl li{flex-basis:min(86vw,600px)}
+.st .ph{position:relative;display:block;height:min(82vw,500px);overflow:hidden;isolation:isolate;background:radial-gradient(75% 62% at 50% 50%,#fff 0,#dfe5ff 34%,#8d9ad8 74%,#3c4a96 100%)}
+.st li:nth-child(odd) .ph{background:radial-gradient(75% 62% at 50% 50%,#fffaf0 0,#fbe3b8 34%,#d9a95f 74%,#7d5526 100%)}
+.st .ph::after{content:"";position:absolute;inset:auto 14% 12%;height:7%;z-index:-1;border-radius:50%;background:#0003;filter:blur(14px)}
+.st .sl .ph img{width:100%;height:100%;object-fit:contain;padding:10px 4%;background:none;mix-blend-mode:multiply;filter:brightness(1.1)}
+.st .sl h3{font-size:clamp(26px,2.4vw,32px)}
 .st .sl li[hidden],.st [hidden]{display:none}
 .ft{display:grid;gap:10px;margin-top:22px}.ft div{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-inline:max(20px,calc(50vw - 600px))}.ft div::-webkit-scrollbar{display:none}
 .ft button{flex:none;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid #ffffff50;background:none;color:var(--ink);font:600 16px/1 inherit;font-family:inherit;cursor:pointer}
@@ -106,14 +111,14 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 .gl .sl li{flex-basis:min(84vw,560px)}.gl .sl li img{height:auto;aspect-ratio:4/3;object-fit:cover;padding:0;background:var(--up)}.gl .sl p{margin-top:12px}
 .st .k{color:var(--sub);margin-top:4px}.st .pr{color:var(--ink);font-size:21px;font-weight:600;margin-top:10px}
 .st .s{display:inline-block;margin-top:12px;padding:3px 14px;border-radius:99px;background:var(--gold);color:#1a1405;font-weight:600;font-size:15px}
-.st .out .s{background:none;border:1.5px solid #ffffff60;color:var(--sub)}.st .out img{opacity:.55}
+.st .out .s{background:none;border:1.5px solid #ffffff60;color:var(--sub)}.st .out .ph{filter:saturate(.3) brightness(.72)}
 .st .w .as{color:var(--sub);font-size:15px;margin-top:14px}
-@media(min-width:760px){.st .sl.one li{flex:0 0 min(100%,860px);display:grid;grid-template-columns:420px 1fr;column-gap:36px;align-content:center;padding:0}.st .sl.one li>:first-child{grid-row:1/9}.st .sl.one h3{font-size:34px}.st .sl.one .s{justify-self:start;align-self:start}}
+@media(min-width:760px){.st .sl.one li{flex:0 0 min(100%,1100px);display:grid;grid-template-columns:600px 1fr;column-gap:36px;align-content:center;padding:0}.st .sl.one li>:first-child{grid-row:1/9}.st .sl.one h3{font-size:34px}.st .sl.one .s{justify-self:start;align-self:start}}
 .sl h3{font-size:24px;margin-top:20px;line-height:1.25}.sl p{margin-top:8px;color:var(--sub)}
 </style>
 <section class="lead"><div class="w"><h2>수원에서 자전거 찾으신다면, 매장에서 직접 보고 고르세요</h2><p>전기자전거와 일반자전거를 한자리에서 비교해 보세요.</p></div></section>
-<article class="bk"><img src="img/slim-big.webp" width="777" height="1101" loading="lazy" alt="동그란 라이트와 긴 시트가 달린 검은색 퀄리스포츠 엑스트론 슬림 전기자전거">
-  <div class="w"><h2>엑스트론 슬림</h2><p>퀄리스포츠. 군더더기 없는 블랙 프레임, 길게 이어지는 시트. 단정하고 강렬합니다.</p></div></article>
+<article class="bk"><img src="img/slim-big.webp" width="777" height="1101" loading="lazy" alt="동그란 라이트와 긴 시트가 달린 검은색 퀄리스포츠 엑스트론 슬립 전기자전거">
+  <div class="w"><h2>엑스트론 슬립</h2><p>퀄리스포츠. 군더더기 없는 블랙 프레임, 길게 이어지는 시트. 단정하고 강렬합니다.</p></div></article>
 <section class="ln st" id="stock" aria-labelledby="t" hidden><div class="w hd"><h2 id="t">지금 매장에 있는 자전거</h2><div class="nv"><button type="button" data-d="-1" aria-label="매장 자전거 이전">‹</button><button type="button" data-d="1" aria-label="매장 자전거 다음">›</button></div></div>
 <div class="ft"><div role="group" aria-label="브랜드 고르기"><span>브랜드</span></div><div role="group" aria-label="종류 고르기"><span>종류</span></div></div>
 <ul class="sl" tabindex="0" aria-label="지금 매장에 있는 자전거 목록, 옆으로 넘겨 보기"></ul><div class="w"><p class="as"></p></div></section>
@@ -276,7 +281,7 @@ get('data/products.json').then(j => {
     const li = el('li', i.stock ? '' : 'out'), t = title(i, old), row = { li, type: String(i.type || '').trim(), brand: String(i.brand || '').trim() };
     const g = el('img'); g.loading = 'lazy'; g.alt = t; g.width = 400; g.height = 300; g.src = i.photo;
     g.onerror = () => { li.remove(); R.splice(R.indexOf(row), 1); show(); };
-    li.append(g, el('h3', '', t));
+    const ph = el('div', 'ph'); ph.append(g); li.append(ph, el('h3', '', t));
     const y = /^\d{4}$/.test(String(i.year || '')) ? i.year + '년식' : '', c = Array.isArray(i.colors) ? i.colors.filter(Boolean).join(', ') : '';
     const k = [row.type, y, c].filter(Boolean).join(', '); if (k) li.append(el('p', 'k', k));
     li.append(el('p', 'pr', typeof i.price === 'number' && i.price > 0 ? i.price.toLocaleString('ko-KR') + '원' + (i.price_from ? '부터' : '') : '가격 문의'));
