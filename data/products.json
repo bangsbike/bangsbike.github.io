@@ -1,23 +1,12 @@
 {
- "updated": "2026-12-19T06:48:49.620Z",
+ "updated": "2026-12-19T08:01:54.143Z",
  "items": [
-  {
-   "id": "m9uaufx",
-   "type": "로드",
-   "brand": "알톤",
-   "name": "25 자비스16",
-   "colors": [
-    "블랙"
-   ],
-   "price": 770000,
-   "stock": true,
-   "photo": "data/photos/m9uaufx-uunn6s.jpg"
-  },
   {
    "id": "mw7d414",
    "type": "로드",
    "brand": "산타자",
-   "name": "26 에테르 1.0D",
+   "name": "에테르 1.0D",
+   "year": "2026",
    "colors": [
     "블랙"
    ],
@@ -26,10 +15,24 @@
    "photo": "data/photos/mw7d414-6uwfuy.jpg"
   },
   {
+   "id": "m9uaufx",
+   "type": "로드",
+   "brand": "알톤",
+   "name": "자비스16",
+   "year": "2025",
+   "colors": [
+    "블랙"
+   ],
+   "price": 770000,
+   "stock": true,
+   "photo": "data/photos/m9uaufx-uunn6s.jpg"
+  },
+  {
    "id": "m1fjejrp",
    "type": "전기자전거",
    "brand": "퀄리스포츠",
-   "name": "26 퀄리 엑스트론 시티 맥스",
+   "name": "엑스트론 시티 맥스",
+   "year": "2026",
    "colors": [
     "블랙"
    ],
@@ -38,10 +41,23 @@
    "photo": "data/photos/m1fjejrp-nsqyla.jpg"
   },
   {
+   "id": "m19feu92",
+   "type": "전기자전거",
+   "brand": "퀄리스포츠",
+   "name": "엑스트론 투어",
+   "colors": [
+    "블랙"
+   ],
+   "price": 1690000,
+   "stock": true,
+   "photo": "data/photos/m19feu92-1j7e81o.jpg"
+  },
+  {
    "id": "m5h0041",
    "type": "전기자전거",
    "brand": "퀄리스포츠",
-   "name": "26 퀄리 엑스트론 투어 맥스",
+   "name": "엑스트론 투어 맥스",
+   "year": "2026",
    "colors": [
     "블랙"
    ],
@@ -53,7 +69,8 @@
    "id": "mf8mft6",
    "type": "전기자전거",
    "brand": "퀄리스포츠",
-   "name": "26 퀄리 엑스트론 EQ",
+   "name": "엑스트론 EQ",
+   "year": "2026",
    "colors": [
     "블랙"
    ],
@@ -62,58 +79,11 @@
    "photo": "data/photos/mf8mft6-jdp8hu.jpg"
   },
   {
-   "id": "m19feu92",
-   "type": "전기자전거",
-   "brand": "퀄리스포츠",
-   "name": "26퀄리 엑스트론 투어",
-   "colors": [
-    "블랙"
-   ],
-   "price": 1690000,
-   "stock": true,
-   "photo": "data/photos/m19feu92-1j7e81o.jpg"
-  },
-  {
-   "id": "m1gq65vh",
-   "type": "MTB",
-   "brand": "알톤",
-   "name": "26 로체스터 24",
-   "colors": [
-    "블랙"
-   ],
-   "price": 380000,
-   "stock": true,
-   "photo": ""
-  },
-  {
-   "id": "m18atx4s",
-   "type": "MTB",
-   "brand": "산타자",
-   "name": "26 엠버 1.0 24",
-   "colors": [
-    "블루"
-   ],
-   "price": 410000,
-   "stock": true,
-   "photo": "data/photos/m18atx4s-8g34j4.jpg"
-  },
-  {
-   "id": "murlrdo",
-   "type": "MTB",
-   "brand": "산타자",
-   "name": "26 엠버 1.0 27.5",
-   "colors": [
-    "블랙"
-   ],
-   "price": 425000,
-   "stock": true,
-   "photo": "data/photos/murlrdo-rqvv2m.jpg"
-  },
-  {
    "id": "m1kxpmx3",
    "type": "MTB",
    "brand": "코난트",
-   "name": "26 코난트 26V",
+   "name": "26V",
+   "year": "2026",
    "colors": [
     "그린"
    ],
@@ -122,10 +92,24 @@
    "photo": "data/photos/m1kxpmx3-1qox9o5.jpg"
   },
   {
+   "id": "m18atx4s",
+   "type": "MTB",
+   "brand": "산타자",
+   "name": "엠버 1.0 24",
+   "year": "2026",
+   "colors": [
+    "블루"
+   ],
+   "price": 410000,
+   "stock": true,
+   "photo": "data/photos/m18atx4s-8g34j4.jpg"
+  },
+  {
    "id": "m1t5ohcz",
    "type": "MTB",
    "brand": "스마트",
-   "name": "26 테트라 22",
+   "name": "테트라 22",
+   "year": "2026",
    "colors": [
     "매트그레이"
    ],
@@ -146,16 +130,17 @@
    "photo": "data/photos/mx7ytwk-1kgmwct.jpg"
   },
   {
-   "id": "mcnc339",
+   "id": "murlrdo",
    "type": "MTB",
-   "brand": "코난트",
-   "name": "26 코난트 370D",
+   "brand": "산타자",
+   "name": "엠버 1.0 27.5",
+   "year": "2026",
    "colors": [
-    "블랙그레이"
+    "블랙"
    ],
-   "price": 440000,
+   "price": 425000,
    "stock": false,
-   "photo": ""
+   "photo": "data/photos/murlrdo-rqvv2m.jpg"
   }
  ]
 }
