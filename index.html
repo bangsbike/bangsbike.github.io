@@ -60,6 +60,7 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 @media(min-width:760px){.hero h1 span{font-size:min(15vw,23svh,190px)}.hero .r{display:flex;justify-content:space-between;align-items:end;gap:32px}}
 @media(max-width:759px){.hero .go{display:none}.hero .f img{object-fit:contain;object-position:top;animation:none}.hero::after{background:linear-gradient(0deg,#0a0f24 12%,#0a0f24d9 30%,#0a0f2470 42%,#0a0f2400 54%)}.hero .w{padding-bottom:22px}.hero h1 small{font-size:18px;margin-bottom:8px}.hero h1 span{font-size:13.6vw}.hero .cp{margin-top:14px;font-size:20px}.hero p{margin-top:4px;font-size:16px}.hero .nb{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}.hero .nb .now{margin:0}.hero .lk{margin:0;min-height:44px;padding:0 16px;font-size:15px;flex:none}}
+.hero .f.cv img{object-fit:cover!important;object-position:50% 40%!important;-webkit-mask:none!important;mask:none!important}
 @media(min-width:760px){.hero .f img{object-fit:contain;object-position:100% 50%;animation:none;-webkit-mask:linear-gradient(270deg,#000 36svh,#0000 min(54svh,540px));mask:linear-gradient(270deg,#000 36svh,#0000 min(54svh,540px))}
 .hero::after{background:linear-gradient(90deg,#0a0f24cc 20%,#0a0f2400 75%),linear-gradient(0deg,#0a0f24 3%,#0a0f2499 22%,#0a0f2400 50%)}}
 </style>
@@ -85,17 +86,31 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 @media(min-width:900px){.bk{background:radial-gradient(38% 46% at 68% 47%,#f3d29b 0,#b08344 34%,#35284c 70%,#0a0f24 100%)}.bk img{height:90%;top:5%;left:68%;max-width:56vw}.bk h2{max-width:5em}}
 .ln{padding-block:80px 8px}
 .hd{display:flex;justify-content:space-between;align-items:end;gap:20px}.hd h2{font-size:clamp(34px,5vw,60px)}
-.nv{display:flex;gap:8px}.nv[hidden]{display:none}.nv button{width:48px;height:48px;border-radius:50%;border:1.5px solid #ffffff60;background:none;color:#fff;font:400 26px/1 sans-serif;padding:0 0 4px;cursor:pointer}
+.nv{display:flex;gap:8px;flex:none}.nv[hidden]{display:none}.nv button{flex:none;width:48px;height:48px;border-radius:50%;border:1.5px solid #ffffff60;background:none;color:#fff;font:400 26px/1 sans-serif;padding:0 0 4px;cursor:pointer}
 .sl{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:28px;padding-inline:max(20px,calc(50vw - 600px));scroll-padding-inline:max(20px,calc(50vw - 600px));scrollbar-width:none}
 .sl::-webkit-scrollbar{display:none}
 .sl li{flex:0 0 min(80vw,400px);scroll-snap-align:start;padding-bottom:22px}
 .sl li img{width:100%;height:min(104vw,500px);object-fit:contain;padding:26px 18px;background:radial-gradient(70% 56% at 50% 46%,#8f9cd6 0,#4655a0 42%,#18214f 100%)}
 .sl .g img{background:radial-gradient(70% 56% at 50% 46%,#f0cf96 0,#a97b3d 42%,#2e2346 100%)}
+.st .sl li img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;padding:20px;background:#fff}
+.st .sl li[hidden],.st [hidden]{display:none}
+.ft{display:grid;gap:10px;margin-top:22px}.ft div{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-inline:max(20px,calc(50vw - 600px))}.ft div::-webkit-scrollbar{display:none}
+.ft button{flex:none;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid #ffffff50;background:none;color:var(--ink);font:600 16px/1 inherit;font-family:inherit;cursor:pointer}
+.ft button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1a1405}.ft button:disabled{opacity:.35;cursor:default}
+.gl .sl li{flex-basis:min(84vw,560px)}.gl .sl li img{height:auto;aspect-ratio:4/3;object-fit:cover;padding:0;background:var(--up)}.gl .sl p{margin-top:12px}
+.st .k{color:var(--sub);margin-top:4px}.st .pr{color:var(--ink);font-size:21px;font-weight:600;margin-top:10px}
+.st .s{display:inline-block;margin-top:12px;padding:3px 14px;border-radius:99px;background:var(--gold);color:#1a1405;font-weight:600;font-size:15px}
+.st .out .s{background:none;border:1.5px solid #ffffff60;color:var(--sub)}.st .out img{opacity:.55}
+.st .w .as{color:var(--sub);font-size:15px;margin-top:14px}
+@media(min-width:760px){.st .sl.one li{flex:0 0 min(100%,860px);display:grid;grid-template-columns:420px 1fr;column-gap:36px;align-content:center;padding:0}.st .sl.one li>:first-child{grid-row:1/9}.st .sl.one h3{font-size:34px}.st .sl.one .s{justify-self:start;align-self:start}}
 .sl h3{font-size:24px;margin-top:20px;line-height:1.25}.sl p{margin-top:8px;color:var(--sub)}
 </style>
 <section class="lead"><div class="w"><h2>수원에서 자전거 찾으신다면, 매장에서 직접 보고 고르세요</h2><p>전기자전거와 일반자전거를 한자리에서 비교해 보세요.</p></div></section>
 <article class="bk"><img src="img/slim-big.webp" width="777" height="1101" loading="lazy" alt="동그란 라이트와 긴 시트가 달린 검은색 퀄리스포츠 엑스트론 슬림 전기자전거">
   <div class="w"><h2>엑스트론 슬림</h2><p>퀄리스포츠. 군더더기 없는 블랙 프레임, 길게 이어지는 시트. 단정하고 강렬합니다.</p></div></article>
+<section class="ln st" id="stock" aria-labelledby="t" hidden><div class="w hd"><h2 id="t">지금 매장에 있는 자전거</h2><div class="nv"><button type="button" data-d="-1" aria-label="매장 자전거 이전">‹</button><button type="button" data-d="1" aria-label="매장 자전거 다음">›</button></div></div>
+<div class="ft"><div role="group" aria-label="종류 고르기"></div><div role="group" aria-label="브랜드 고르기"></div></div>
+<ul class="sl" tabindex="0" aria-label="지금 매장에 있는 자전거 목록, 옆으로 넘겨 보기"></ul><div class="w"><p class="as"></p></div></section>
 <section class="ln" aria-labelledby="e"><div class="w hd"><h2 id="e">전기자전거</h2><div class="nv"><button type="button" data-d="-1" aria-label="전기자전거 이전">‹</button><button type="button" data-d="1" aria-label="전기자전거 다음">›</button></div></div>
 <ul class="sl" tabindex="0" aria-label="전기자전거 목록, 옆으로 넘겨 보기">
 <li class="g"><img src="img/python.webp" width="740" height="900" loading="lazy" alt="동그란 큰 라이트와 갈색 옆면 타이어를 단 검은색 파이톤 20 전기자전거"><h3>파이톤 20</h3><p>클래식한 원형 라이트와 묵직한 브라운 타이어. 세워 두기만 해도 시선을 끕니다.</p></li>
@@ -133,6 +148,7 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 .fix ol{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:28px 14px}
 .fix ol img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .fix ol h3{font-size:21px;margin-top:14px}.fix ol p{margin-top:4px;color:var(--sub);font-size:15px;line-height:1.5}
+.fix ol.my img{aspect-ratio:4/3}.fix ol.my.one{grid-template-columns:1fr}.fix ol.my.one img{aspect-ratio:16/9}
 .fix dl{display:grid;gap:22px;margin:52px 0 32px}.fix dt{font-weight:600;font-size:21px}.fix dd{margin:4px 0 0;color:var(--sub)}
 @media(min-width:760px){.fix ol{grid-template-columns:repeat(4,1fr);gap:20px}.fix dl{grid-template-columns:repeat(3,1fr);gap:32px}}
 .vch{background:var(--red);padding-block:84px}
@@ -167,6 +183,8 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 @media(min-width:860px){.visit .g{grid-template-columns:1fr auto;gap:64px}.visit .p{align-self:start;width:auto;height:min(96vh,1000px);max-width:46vw;object-fit:cover;margin:0}}
 @media(max-width:859px){.visit{padding-bottom:0}}
 </style>
+<section class="ln gl" id="shop" aria-labelledby="g" hidden><div class="w hd"><h2 id="g">매장 둘러보기</h2><div class="nv"><button type="button" data-d="-1" aria-label="매장 사진 이전">‹</button><button type="button" data-d="1" aria-label="매장 사진 다음">›</button></div></div>
+<ul class="sl" tabindex="0" aria-label="매장 사진, 옆으로 넘겨 보기"></ul></section>
 <section class="visit" id="visit"><div class="w"><h2>찾아오는 길</h2><div class="g"><div>
   <address>경기도 수원시 영통구 태장로 81, 101-1호</address><p class="n">빨간 「알톤스포츠 신영통점」 간판을 찾아 주세요.</p>
   <div class="maps"><a class="b" href="https://map.naver.com/p/search/%EC%95%8C%ED%86%A4%EC%9E%90%EC%A0%84%EA%B1%B0%20%EB%B0%A9%EC%8A%A4%EB%B0%94%EC%9D%B4%ED%81%AC">네이버 지도</a><a class="b" href="https://map.kakao.com/?q=%EC%88%98%EC%9B%90%20%EB%B0%A9%EC%8A%A4%EB%B0%94%EC%9D%B4%ED%81%AC">카카오맵</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%88%98%EC%9B%90%20%EB%B0%A9%EC%8A%A4%EB%B0%94%EC%9D%B4%ED%81%AC">구글 지도</a></div>
@@ -215,6 +233,77 @@ const k = new Date(Date.now() + 9 * 3600e3), m = k.getUTCMonth() + 1, d = k.getU
 const winter = m >= 11 || m <= 2, nth = Math.ceil(d / 7), off = mon && (winter || nth === 2 || nth === 4), end = winter ? 19 : 20;
 document.getElementById(winter ? 'win' : 'sum').className = 'cur';
 document.getElementById('now').textContent = off ? '오늘은 휴무일입니다.' : h < 10 ? '오늘은 오전 10시에 문을 엽니다.' : h < end ? `지금 영업 중, 오후 ${end - 12}시까지` : '오늘 영업을 마쳤습니다.';
+
+// 휠로그가 올린 재고와 사진 (data 폴더는 읽기만 합니다)
+const get = f => fetch(f, { cache: 'no-cache' }).then(x => x.ok ? x.json() : null).catch(() => null);
+const ok = f => typeof f === 'string' && /^data\/(photos|site)\/[\w.-]+\.(jpe?g|png|webp)$/i.test(f);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
+// 휠로그 예전 판은 이름 앞에 연식과 브랜드 줄임말이 붙어 있어서 여기서 뺍니다. 새 판(year 칸이 있음)은 그대로 씁니다.
+const title = (i, old) => {
+  const b = String(i.brand || '').trim(); let t = String(i.name || '').trim();
+  if (old) {
+    const a = t.replace(/^2\d(?:년식?|년형)?(?![\d.]|\s*(?:인치|단|["”]))\s*/, '').split(/\s+/);
+    if (b && a.length > 1 && a[0].length > 1 && b.startsWith(a[0])) a.shift();
+    t = a.join(' ');
+  }
+  return b && !t.startsWith(b) ? `${b} ${t}`.trim() : t;
+};
+
+get('data/products.json').then(j => {
+  const all = (j && Array.isArray(j.items) ? j.items : []).filter(Boolean), old = !all.some(i => 'year' in i);
+  const L = all.filter(i => i.name && ok(i.photo) && !/아동|어린이|주니어|유아/.test(i.type || ''));
+  if (!L.length) return;
+  L.sort((a, b) => !!b.stock - !!a.stock);
+  const box = document.getElementById('stock'), ul = box.querySelector('ul'), on = { type: '', brand: '' }, R = [], B = [];
+  ul.classList.toggle('one', L.length === 1);
+
+  const show = () => {
+    R.forEach(x => { x.li.hidden = !!((on.type && x.type !== on.type) || (on.brand && x.brand !== on.brand)); });
+    B.forEach(x => { x.b.setAttribute('aria-pressed', on[x.k] === x.v); const o = x.k === 'type' ? 'brand' : 'type'; x.b.disabled = !!x.v && !R.some(y => y[x.k] === x.v && (!on[o] || y[o] === on[o])); });
+    ul.scrollLeft = 0; box.hidden = !R.length; dispatchEvent(new Event('resize'));
+  };
+  L.forEach(i => {
+    const li = el('li', i.stock ? '' : 'out'), t = title(i, old), row = { li, type: String(i.type || '').trim(), brand: String(i.brand || '').trim() };
+    const g = el('img'); g.loading = 'lazy'; g.alt = t; g.width = 400; g.height = 300; g.src = i.photo;
+    g.onerror = () => { li.remove(); R.splice(R.indexOf(row), 1); show(); };
+    li.append(g, el('h3', '', t));
+    const y = /^\d{4}$/.test(String(i.year || '')) ? i.year + '년식' : '', c = Array.isArray(i.colors) ? i.colors.filter(Boolean).join(', ') : '';
+    const k = [row.type, y, c].filter(Boolean).join(', '); if (k) li.append(el('p', 'k', k));
+    li.append(el('p', 'pr', typeof i.price === 'number' && i.price > 0 ? i.price.toLocaleString('ko-KR') + '원' + (i.price_from ? '부터' : '') : '가격 문의'));
+    li.append(el('span', 's', i.stock ? '매장에 있어요' : '품절')); ul.append(li); R.push(row);
+  });
+
+  box.querySelectorAll('.ft div').forEach((d, n) => {
+    const k = n ? 'brand' : 'type', V = [...new Set(R.map(x => x[k]).filter(Boolean))];
+    if (V.length < 2) { d.hidden = true; return; }
+    ['', ...V].forEach(v => { const b = el('button', '', v || (n ? '모든 브랜드' : '모든 종류')); b.type = 'button'; b.onclick = () => { on[k] = v; show(); }; B.push({ b, k, v }); d.append(b); });
+  });
+
+  const u = new Date(j.updated), as = box.querySelector('.as');
+  if (isNaN(u)) as.remove(); else { const q = new Date(+u + 9 * 3600e3), H = q.getUTCHours(); as.textContent = `${q.getUTCMonth() + 1}월 ${q.getUTCDate()}일 ${H ? (H < 12 ? '오전 ' : '오후 ') + (H % 12 || 12) : '밤 12'}시 기준`; }
+  show();
+});
+
+get('data/site.json').then(j => {
+  const P = (j && Array.isArray(j.photos) ? j.photos : []).filter(x => x && ok(x.file)).map(x => ({ n: String(x.title || '').trim(), t: String(x.title || '').replace(/\s/g, ''), f: x.file }));
+  const pick = r => P.filter(x => r.test(x.t)), load = (f, go) => { const g = new Image(); g.onload = () => go(g); g.src = f; };
+  const hero = document.querySelectorAll('.hero picture');
+  const a = pick(/^첫화면/)[0]; if (a) load(a.f, g => { hero[0].classList.toggle('cv', g.naturalWidth / g.naturalHeight > .7); const i = hero[0].querySelector('img'); i.src = a.f; i.alt = '방스바이크 첫 화면 사진'; });
+  const b = pick(/^매장안/)[0]; if (b) load(b.f, () => { hero[1].querySelectorAll('source').forEach(x => x.remove()); hero[1].querySelector('img').src = b.f; });
+  const s = pick(/^(매장앞|매장입구|찾아오는길|간판)/)[0]; if (s) load(s.f, g => { const i = document.querySelector('.visit .p'); i.width = g.naturalWidth; i.height = g.naturalHeight; i.src = s.f; i.alt = '방스바이크 매장 앞 모습'; });
+  // 자리가 정해지지 않은 사진은 「매장 둘러보기」로 모읍니다.
+  const G = P.filter(x => x !== a && x !== b && x !== s && !/^수리/.test(x.t)), gb = document.getElementById('shop');
+  if (G.length) {
+    const gu = gb.querySelector('ul');
+    G.forEach(x => { const l = el('li'), i = el('img'), cap = /\.(jpe?g|png|webp)$|^(IMG|DSC|KakaoTalk|Screenshot)?[_\d-]*$/i.test(x.t) ? '' : x.n; i.loading = 'lazy'; i.alt = cap || '방스바이크 매장 사진'; i.onerror = () => { l.remove(); gb.hidden = !gu.children.length; }; i.src = x.f; l.append(i); if (cap) l.append(el('p', '', cap)); gu.append(l); });
+    gb.hidden = false; dispatchEvent(new Event('resize'));
+  }
+  const f = pick(/^수리/); if (f.length) load(f[0].f, () => {
+    const o = document.querySelector('.fix ol'); o.className = 'my' + (f.length === 1 ? ' one' : '');
+    o.replaceChildren(...f.map(x => { const l = el('li'), i = el('img'); i.loading = 'lazy'; i.alt = '방스바이크 자전거 수리 사진'; i.onerror = () => l.remove(); i.src = x.f; l.append(i); return l; }));
+    document.querySelector('.fix .in').textContent = '보이지 않는 곳까지 꼼꼼하게 정비합니다.';
+  });
+});
 
 // 실제 주소에서만 구글 지도를 보여 줍니다.
 if (/(^|\.)bangsbike\.com$|^bangsbike\.github\.io$/.test(location.hostname)) {
