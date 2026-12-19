@@ -48,7 +48,7 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 <style>
 .top{border-bottom:1px solid var(--line)}.top .w{display:flex;align-items:center;gap:12px;height:76px}.top b{font:400 27px/1 "Black Han Sans","Gothic A1","Malgun Gothic",sans-serif;letter-spacing:-.02em;white-space:nowrap}.top a{margin-left:auto;min-height:44px;display:flex;align-items:center;font-size:16px;font-weight:600;text-decoration:none;white-space:nowrap;color:var(--ink)}.lo{height:52px;width:auto;display:block;aspect-ratio:400/203.2}
 .hero{position:relative;height:66svh;min-height:440px;max-height:820px;display:flex;align-items:center;overflow:hidden;isolation:isolate}
-.hero>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 50%;opacity:0;transition:opacity 1.4s ease}.hero>img.on{opacity:1}
+.hero>:is(img,video){position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 50%;opacity:0;transition:opacity 1.4s ease}.hero>.on{opacity:1}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0a0f24f0 0,#0a0f24d0 30%,#0a0f2460 55%,#0a0f2400 78%)}
 .hero h1 b{display:block;width:max-content;font:400 60px/1 "Black Han Sans","Gothic A1","Malgun Gothic",sans-serif;font-size:min(8.4vw,15svh,138px);letter-spacing:-.035em;margin-left:-.07em;transform:skewX(-8deg);transform-origin:0 100%}
 .hero h1 span{display:block;margin-top:14px;font-size:clamp(19px,2.5vw,34px);letter-spacing:-.045em;line-height:1.25}
@@ -163,6 +163,7 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
 .fix ol img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
 .fix ol h3{font-size:21px;margin-top:14px}.fix ol p{margin-top:4px;color:var(--sub);font-size:15px;line-height:1.5}
 .fix ol.my img{aspect-ratio:4/3}.fix ol.my.one{grid-template-columns:1fr}.fix ol.my.one img{aspect-ratio:16/9}
+.fix .two{display:grid;gap:28px;margin-top:72px;align-items:center}.fix h3.big{font-size:clamp(28px,3.6vw,46px)}.fix .two p{margin-top:14px;color:var(--sub);font-size:18px;max-width:26em}.fix video{display:block;width:100%;aspect-ratio:16/9;background:#000;object-fit:cover}@media(min-width:760px){.fix .two{grid-template-columns:1fr 1.5fr;gap:48px}}
 .fix dl{display:grid;gap:22px;margin:52px 0 32px}.fix dt{font-weight:600;font-size:21px}.fix dd{margin:4px 0 0;color:var(--sub)}
 @media(min-width:760px){.fix ol{grid-template-columns:repeat(4,1fr);gap:20px}.fix dl{grid-template-columns:repeat(3,1fr);gap:32px}}
 .vch{background:var(--red);padding-block:84px}
@@ -177,6 +178,15 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
 <li><img src="img/fix2.jpg" width="720" height="720" loading="lazy" alt="깨끗하게 닦은 모터 안쪽 기어"><h3>세척</h3><p>굳은 그리스를 말끔히 닦아 냅니다</p></li>
 <li><img src="img/fix3.jpg" width="720" height="720" loading="lazy" alt="새 붉은 그리스를 바른 모터 안쪽 기어"><h3>윤활</h3><p>새 그리스를 고르게 바릅니다</p></li>
 <li><img src="img/fix4.jpg" width="720" height="720" loading="lazy" alt="새 유성기어를 끼운 전기자전거 모터"><h3>조립</h3><p>새 유성기어를 끼워 마무리합니다</p></li>
+  </ol>
+  <div class="two"><div><h3 class="big">따라락 소리가 나나요?</h3><p>유성기어가 고장 났을 때 나는 소리입니다. 소리를 켜고 들어 보세요.</p></div>
+  <video src="img/sound.mp4" poster="img/sound.jpg" controls playsinline preload="none" aria-label="유성기어가 고장 난 전기자전거 바퀴가 돌며 따라락 소리를 내는 영상"></video></div>
+  <div style="margin-top:72px"><h3 class="big">물이 들어간 모터</h3></div>
+  <ol>
+<li><img src="img/wet1.jpg" width="900" height="900" loading="lazy" alt="물이 들어가 붉게 녹슨 전기자전거 모터 안쪽"><h3>녹슨 모터</h3><p>물이 들어가 안쪽까지 녹이 슬었습니다</p></li>
+<li><img src="img/wet2.jpg" width="900" height="900" loading="lazy" alt="심하게 닳고 녹이 낀 유성기어 세 개"><h3>망가진 유성기어</h3><p>톱니가 닳고 녹이 끼었습니다</p></li>
+<li><img src="img/wet3.jpg" width="900" height="900" loading="lazy" alt="새 흰색 유성기어 세 개"><h3>새 유성기어</h3><p>새 부품으로 바꿉니다</p></li>
+<li><img src="img/wet4.jpg" width="900" height="900" loading="lazy" alt="그리스를 바르고 새 유성기어를 끼운 모터"><h3>조립</h3><p>그리스를 바르고 다시 끼웁니다</p></li>
   </ol>
   <dl><div><dt>예약 없이 편하게</dt><dd>영업시간에 자전거와 함께 방문해 주세요.</dd></div>
   <div><dt>타 매장 구매 자전거도</dt><dd>전기자전거 수리와 일반자전거 수리 모두 가능합니다.</dd></div>
@@ -272,14 +282,24 @@ document.getElementById(winter ? 'win' : 'sum').className = 'cur';
 let spin, own = false;
 function slides(list, mine) {
   const hb = document.querySelector('.hero'), still = matchMedia('(prefers-reduced-motion:reduce)').matches;
-  Promise.all(list.map(([f, t]) => new Promise(go => { const g = new Image(); g.alt = t; g.onload = () => go(g); g.onerror = () => go(); g.src = f; }))).then(L => {
+  Promise.all(list.map(([f, t]) => new Promise(go => {
+    if (/\.mp4$/.test(f)) { const v = document.createElement('video'); v.muted = v.playsInline = true; v.preload = 'auto'; v.setAttribute('aria-label', t); v.onloadeddata = () => go(v); v.onerror = () => go(); setTimeout(() => go(), 15000); v.src = f; return; }
+    const g = new Image(); g.alt = t; g.onload = () => go(g); g.onerror = () => go(); g.src = f; }))).then(L => {
     L = L.filter(Boolean); if (!L.length || (own && !mine)) return; if (mine) own = true;
-    clearInterval(spin); const old = [...hb.querySelectorAll(':scope>img')];
-    if (mine) { old.forEach(x => x.remove()); L[0].className = 'on'; hb.prepend(...L); } else { old[0].after(...L); L.unshift(old[0]); }
-    let k = 0; if (L.length > 1 && !still) spin = setInterval(() => { if (document.hidden) return; L[k].className = ''; k = (k + 1) % L.length; L[k].className = 'on'; }, 5000);
+    clearTimeout(spin); const old = [...hb.querySelectorAll(':scope>img,:scope>video')];
+    if (mine) { old.forEach(x => x.remove()); hb.prepend(...L); } else { old[0].after(...L); L.unshift(old[0]); }
+    let k = 0; const show = () => {
+      L.forEach((x, n) => { x.className = n === k ? 'on' : ''; });
+      const v = L[k]; if (v.play) { v.currentTime = 0; v.play().catch(() => {}); }
+      if (L.length > 1 && !still) spin = setTimeout(() => { if (!document.hidden) k = (k + 1) % L.length; show(); }, v.play ? Math.min(v.duration || 7, 12) * 1000 - 900 : 5000);
+    };
+    show();
   });
 }
-addEventListener('load', () => slides([['img/hero-2.jpg', '나무 선반과 타이어가 보이는 방스바이크 매장 안'], ['img/hero-3.jpg', '조명이 켜진 방스바이크 매장 안 자전거 선반']]));
+// 짧은 동영상은 소리 없이. 움직임 줄이기나 데이터 절약을 켠 손님께는 사진만 보여 줍니다.
+addEventListener('load', () => slides([
+  ...(matchMedia('(prefers-reduced-motion:reduce)').matches || (navigator.connection && navigator.connection.saveData) ? [] : [['img/ride.mp4', '방스바이크 앞에 세워 둔 접이식 전기자전거를 한 바퀴 도는 영상']]),
+  ['img/hero-in.jpg', '매장 안쪽에서 입구를 바라본 모습, 나무 선반 위아래로 자전거가 진열되어 있습니다']]));
 // 첫 화면: 단추가 이미 보이는 동안 아래 고정 단추는 숨깁니다
 new IntersectionObserver(e => document.querySelector('.bar').classList.toggle('up', e[0].isIntersecting)).observe(document.querySelector('.hero .go'));
 document.getElementById('gs').addEventListener('click', e => { if (document.getElementById('stock').hidden) { e.preventDefault(); document.querySelector('.alt').scrollIntoView(); } });
