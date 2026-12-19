@@ -96,6 +96,7 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 .st .sl li[hidden],.st [hidden]{display:none}
 .ft{display:grid;gap:10px;margin-top:22px}.ft div{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-inline:max(20px,calc(50vw - 600px))}.ft div::-webkit-scrollbar{display:none}
 .ft button{flex:none;min-height:44px;padding:0 18px;border-radius:99px;border:1.5px solid #ffffff50;background:none;color:var(--ink);font:600 16px/1 inherit;font-family:inherit;cursor:pointer}
+.ft span{flex:none;align-self:center;width:46px;color:var(--sub);font-size:14px}
 .ft button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1a1405}.ft button:disabled{opacity:.35;cursor:default}
 .gl .sl li{flex-basis:min(84vw,560px)}.gl .sl li img{height:auto;aspect-ratio:4/3;object-fit:cover;padding:0;background:var(--up)}.gl .sl p{margin-top:12px}
 .st .k{color:var(--sub);margin-top:4px}.st .pr{color:var(--ink);font-size:21px;font-weight:600;margin-top:10px}
@@ -109,7 +110,7 @@ h2{font-size:clamp(38px,6.4vw,80px)}p{margin:0}a{color:inherit}img{display:block
 <article class="bk"><img src="img/slim-big.webp" width="777" height="1101" loading="lazy" alt="동그란 라이트와 긴 시트가 달린 검은색 퀄리스포츠 엑스트론 슬림 전기자전거">
   <div class="w"><h2>엑스트론 슬림</h2><p>퀄리스포츠. 군더더기 없는 블랙 프레임, 길게 이어지는 시트. 단정하고 강렬합니다.</p></div></article>
 <section class="ln st" id="stock" aria-labelledby="t" hidden><div class="w hd"><h2 id="t">지금 매장에 있는 자전거</h2><div class="nv"><button type="button" data-d="-1" aria-label="매장 자전거 이전">‹</button><button type="button" data-d="1" aria-label="매장 자전거 다음">›</button></div></div>
-<div class="ft"><div role="group" aria-label="종류 고르기"></div><div role="group" aria-label="브랜드 고르기"></div></div>
+<div class="ft"><div role="group" aria-label="브랜드 고르기"><span>브랜드</span></div><div role="group" aria-label="종류 고르기"><span>종류</span></div></div>
 <ul class="sl" tabindex="0" aria-label="지금 매장에 있는 자전거 목록, 옆으로 넘겨 보기"></ul><div class="w"><p class="as"></p></div></section>
 <section class="ln" aria-labelledby="e"><div class="w hd"><h2 id="e">전기자전거</h2><div class="nv"><button type="button" data-d="-1" aria-label="전기자전거 이전">‹</button><button type="button" data-d="1" aria-label="전기자전거 다음">›</button></div></div>
 <ul class="sl" tabindex="0" aria-label="전기자전거 목록, 옆으로 넘겨 보기">
@@ -274,9 +275,10 @@ get('data/products.json').then(j => {
   });
 
   box.querySelectorAll('.ft div').forEach((d, n) => {
-    const k = n ? 'brand' : 'type', V = [...new Set(R.map(x => x[k]).filter(Boolean))];
+    const k = n ? 'type' : 'brand', V = [...new Set(R.map(x => x[k]).filter(Boolean))], F = ['전기자전거', 'MTB', '로드', '미니벨로'], at = v => (F.indexOf(v) + 1) || 99;
+    if (n) V.sort((a, b) => at(a) - at(b));
     if (V.length < 2) { d.hidden = true; return; }
-    ['', ...V].forEach(v => { const b = el('button', '', v || (n ? '모든 브랜드' : '모든 종류')); b.type = 'button'; b.onclick = () => { on[k] = v; show(); }; B.push({ b, k, v }); d.append(b); });
+    ['', ...V].forEach(v => { const b = el('button', '', v || '전체'); b.type = 'button'; b.onclick = () => { on[k] = v; show(); }; B.push({ b, k, v }); d.append(b); });
   });
 
   const u = new Date(j.updated), as = box.querySelector('.as');
