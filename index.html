@@ -150,7 +150,7 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
 .ord{padding-block:72px 0}.ord .w>div{border:1.5px solid #ffffff38;padding:34px 24px;display:grid;gap:22px;align-items:center}
 .ord h2{font-size:clamp(28px,3.4vw,44px)}.ord p{margin-top:10px;color:var(--sub)}@media(min-width:760px){.ord .w>div{grid-template-columns:1fr auto;padding:44px}}
 </style>
-<section class="ord"><div class="w"><div><div><h2>찾는 자전거가 없으신가요?</h2><p>원하시는 모델을 말씀해 주시면 주문해 드립니다.</p></div><a class="b f" href="tel:070-8064-8271">주문 문의 070-8064-8271</a></div></div></section>
+<section class="ord"><div class="w"><div><div><h2>찾는 자전거가 없으신가요?</h2><p>원하시는 모델을 말씀해 주시면 주문해 드립니다.</p></div><a class="b f tel" href="tel:070-8064-8271">주문 문의 070-8064-8271</a></div></div></section>
 <section class="lead"><div class="w"><h2>수원에서 자전거 찾으신다면, 매장에서 직접 보고 고르세요</h2><p>전기자전거와 일반자전거를 한자리에서 비교해 보세요.</p></div></section>
 <article class="bk"><img src="img/slim-big.webp" width="777" height="1101" loading="lazy" alt="동그란 라이트와 긴 시트가 달린 검은색 퀄리스포츠 엑스트론 슬립 전기자전거">
   <div class="w"><p class="lb">이달의 추천 자전거</p><h2>엑스트론 슬립</h2><p>퀄리스포츠. 군더더기 없는 블랙 프레임, 길게 이어지는 시트. 단정하고 강렬합니다.</p></div></article>
@@ -195,7 +195,7 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
   <dl><div><dt>예약 없이 편하게</dt><dd>영업시간에 자전거와 함께 방문해 주세요.</dd></div>
   <div><dt>타 매장 구매 자전거도</dt><dd>전기자전거 수리와 일반자전거 수리 모두 가능합니다.</dd></div>
   <div><dt>방문 전 전화 한 통</dt><dd>필요한 부품이 있는지 미리 확인해 드립니다.</dd></div></dl>
-  <a class="b f" href="tel:070-8064-8271">수리 문의 070-8064-8271</a></div></section>
+  <a class="b f tel" href="tel:070-8064-8271">수리 문의 070-8064-8271</a></div></section>
 <section class="vch"><div class="w"><h2>온누리상품권 사용 가능</h2><p>매장에서 결제하실 때 말씀해 주세요.</p><div id="deal" hidden></div></div></section>
 
 <style>
@@ -228,8 +228,9 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
 footer{border-top:1px solid var(--line);padding-block:48px 112px}footer .w{display:grid;gap:24px}
 footer strong{font-size:34px;letter-spacing:-.04em;font-weight:800}footer p{color:var(--sub);font-size:15px;margin-top:10px}
 .soon{border-style:dashed;color:var(--sub)}
-.bar{position:fixed;inset:auto 0 0;z-index:5;display:flex;background:#0a0f24f2;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px}
-.bar .b{flex:1;min-height:50px;padding:0 8px}
+.bar{position:fixed;inset:auto 0 0;z-index:5;display:flex;background:#0a0f24;box-shadow:0 80px 0 80px #0a0f24;clip-path:inset(-1px 0 -80px);border-top:1px solid #3a4265;padding:10px 14px calc(10px + env(safe-area-inset-bottom));gap:10px}
+.bar .b{flex:1;min-height:50px;padding:0 8px;white-space:nowrap}.bar .b:not(.f){background:#0a0f24}
+.b.tel{white-space:nowrap;letter-spacing:-.03em}@media(max-width:759px){.b.tel{display:flex;width:100%;padding:0 10px;font-size:min(17px,4.5vw)}}
 .bar{transition:transform .25s,visibility .25s}.bar.up{transform:translateY(110%);visibility:hidden}
 @media(max-width:759px){.top .w{height:64px}.lo{height:44px}}
 footer .lo{height:64px;margin-bottom:18px}
