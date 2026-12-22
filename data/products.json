@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:31:27.878Z",
+ "updated": "2026-12-22T04:21:42.150Z",
  "items": [
   {
    "id": "m1afy99d",
@@ -169,7 +169,7 @@
    "photo": "data/photos/mf8mft6-jdp8hu.jpg"
   },
   {
-   "id": "m1eebsww",
+   "id": "mvtk008",
    "type": "하이브리드",
    "brand": "코난트",
    "name": "비숑",
@@ -179,7 +179,7 @@
    ],
    "price": 324000,
    "stock": true,
-   "photo": "data/photos/m1eebsww-1g7dg4c.jpg"
+   "photo": "data/photos/mvtk008-1g7dg4c.jpg"
   },
   {
    "id": "mlu280k",
@@ -232,6 +232,19 @@
    "price": 440000,
    "stock": true,
    "photo": "data/photos/mn9aea5-4wriu3.jpg"
+  },
+  {
+   "id": "m1gq65vh",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "로체스터 24",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": 380000,
+   "stock": true,
+   "photo": "data/photos/m1gq65vh-5tkp1lL.jpg"
   },
   {
    "id": "m18atx4s",
