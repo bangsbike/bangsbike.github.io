@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:21:42.150Z",
+ "updated": "2026-12-22T09:42:50.253Z",
  "items": [
   {
    "id": "m1afy99d",
@@ -8,11 +8,118 @@
    "name": "밀로드",
    "year": "2026",
    "colors": [
+    "매트블랙",
     "화이트"
    ],
-   "price": 655000,
+   "price": null,
    "stock": true,
-   "photo": "data/photos/m1afy99d-1qv65yh.jpg"
+   "photo": "data/photos/m1afy99d-1h8cnm1.jpg",
+   "spec": [
+    [
+     "프레임",
+     "700C 알루미늄 프레임 (하이드로포밍, 사이즈: 380/440/490)"
+    ],
+    [
+     "헤드셋",
+     "1-1/8\" (28.6/44/30) 어헤드"
+    ],
+    [
+     "포크",
+     "700C 알루미늄 리지드 포크"
+    ],
+    [
+     "변속시스템",
+     "시마노 [A070] 14단 변속시스템 (2X7)"
+    ],
+    [
+     "변속기 (앞/뒤)",
+     "앞: 시마노 FD-A070 (Ø34.9)"
+    ],
+    [
+     "변속기 (앞)",
+     "뒤: 시마노 RD-A070"
+    ],
+    [
+     "변속기 (뒤)",
+     "시마노 ST-A070"
+    ],
+    [
+     "크랭크셋",
+     "50/34T, 프레임 사이즈 별 165/170mm 알루미늄 크랭크암, PVC 가드"
+    ],
+    [
+     "스프로킷",
+     "시마노 MF-TZ500, 14-28T, 멀티 프리휠"
+    ],
+    [
+     "BB",
+     "카트리지 사각"
+    ],
+    [
+     "브레이크 (앞)",
+     "텍트로 [미라/MIRA] MD-C400 기계식 디스크 브레이크 (앞: Ø160 로터)"
+    ],
+    [
+     "브레이크 (뒤)",
+     "텍트로 [미라/MIRA] MD-C400 기계식 디스크 브레이크 (뒤: Ø160 로터)"
+    ],
+    [
+     "브레이크레버",
+     "알루미늄 보조 브레이크레버"
+    ],
+    [
+     "림",
+     "700C 알루미늄 하이림"
+    ],
+    [
+     "허브 (앞)",
+     "알루미늄 6볼트 디스크 허브 (앞: 32H, QR)"
+    ],
+    [
+     "허브 (뒤)",
+     "알루미늄 6볼트 디스크 허브 (뒤: 32H, QR)"
+    ],
+    [
+     "스포크",
+     "14G 스포크"
+    ],
+    [
+     "타이어/튜브",
+     "700X32C / FV 튜브 (60mm)"
+    ],
+    [
+     "핸들바",
+     "알루미늄 드룸바 (폭: 380,440-400mm / 490-420mm, 드롭: 125mm, 리치: 75mm, Ø31.8)"
+    ],
+    [
+     "핸들스템",
+     "알루미늄 어헤드스템 (익스텐션: 380,440-60mm / 490-80mm, 각도: -7°)"
+    ],
+    [
+     "핸들그립",
+     "EVA 바테이프"
+    ],
+    [
+     "안장",
+     "DDK 안장"
+    ],
+    [
+     "시트포스트",
+     "Ø31.6 X 300mm 알루미늄 시트포스트"
+    ],
+    [
+     "시트클램프",
+     "Ø35 알루미늄 QR 시트클램프"
+    ],
+    [
+     "페달",
+     "알루미늄 페달"
+    ],
+    [
+     "중량",
+     "13.1kg (380)"
+    ]
+   ]
   },
   {
    "id": "mw7d414",
@@ -21,11 +128,25 @@
    "name": "에테르 1.0D",
    "year": "2026",
    "colors": [
+    "그레이",
     "블랙"
    ],
-   "price": 630000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/mw7d414-6uwfuy.jpg"
+  },
+  {
+   "id": "m1i87njd",
+   "type": "로드",
+   "brand": "알톤",
+   "name": "자비스14D",
+   "year": "2025",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1i87njd-j8yujk.jpg"
   },
   {
    "id": "m9uaufx",
@@ -36,9 +157,22 @@
    "colors": [
     "블랙"
    ],
-   "price": 770000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m9uaufx-uunn6s.jpg"
+  },
+  {
+   "id": "m1i0dqan",
+   "type": "로드",
+   "brand": "로얄베이비",
+   "name": "폭스젠",
+   "year": "2025",
+   "colors": [
+    "화이트"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1i0dqan-ce4o2o.jpg"
   },
   {
    "id": "maeblzu",
@@ -49,9 +183,61 @@
    "colors": [
     "블랙"
    ],
-   "price": 688000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/maeblzu-1hwt1el.jpg"
+  },
+  {
+   "id": "m1mxe7dh",
+   "type": "로드",
+   "brand": "코난트",
+   "name": "프레져700JR",
+   "year": "2025",
+   "colors": [
+    "블루"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1mxe7dh-1m7ykua.jpg"
+  },
+  {
+   "id": "m1f8ayyc",
+   "type": "로드",
+   "brand": "코난트",
+   "name": "프리즈마",
+   "year": "2025",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1f8ayyc-18erx9w.jpg"
+  },
+  {
+   "id": "m1nxusfr",
+   "type": "미니벨로",
+   "brand": "산타자",
+   "name": "미니라이드 FD",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1nxusfr-1fcmpwm.jpg"
+  },
+  {
+   "id": "mx7ytwk",
+   "type": "미니벨로",
+   "brand": "산타자",
+   "name": "미니라이드 FD 클래식",
+   "colors": [
+    "그린",
+    "하늘색",
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mx7ytwk-1kgmwct.jpg"
   },
   {
    "id": "m1247lz4",
@@ -62,9 +248,47 @@
    "colors": [
     "베이지"
    ],
-   "price": 390000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m1247lz4-1az9avd.jpg"
+  },
+  {
+   "id": "m1gifm51",
+   "type": "미니벨로",
+   "brand": "스마트",
+   "name": "트래져20",
+   "colors": [
+    "다크그린"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1gifm51-jcpjv2.jpg"
+  },
+  {
+   "id": "m71yfvi",
+   "type": "미니벨로",
+   "brand": "알톤",
+   "name": "힐라리스 Q20",
+   "colors": [
+    "그레이",
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m71yfvi-11k1xcu.jpg"
+  },
+  {
+   "id": "mmet8tf",
+   "type": "시티형",
+   "brand": "산타자",
+   "name": "플로린",
+   "colors": [
+    "베이지",
+    "그레이쉬그린"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mmet8tf-1lyzysv.jpg"
   },
   {
    "id": "m12tkqrf",
@@ -75,7 +299,7 @@
    "colors": [
     "블랙"
    ],
-   "price": 1630000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m12tkqrf-1v5y4o6.jpg"
   },
@@ -87,7 +311,7 @@
    "colors": [
     "블랙"
    ],
-   "price": 1640000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m4d078i-133brpw.jpg"
   },
@@ -100,7 +324,7 @@
    "colors": [
     "블랙"
    ],
-   "price": 1790000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m1fjejrp-nsqyla.jpg"
   },
@@ -112,7 +336,7 @@
    "colors": [
     "블랙"
    ],
-   "price": 1690000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m19feu92-1j7e81o.jpg"
   },
@@ -125,7 +349,7 @@
    "colors": [
     "블랙"
    ],
-   "price": 1790000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m5h0041-1sk2a0d.jpg"
   },
@@ -138,7 +362,7 @@
    "colors": [
     "블랙"
    ],
-   "price": 1790000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m17psxdd-6bx5cx.jpg"
   },
@@ -151,7 +375,7 @@
    "colors": [
     "블랙"
    ],
-   "price": 1790000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m62s6s1-1xecm0i.jpg"
   },
@@ -164,7 +388,7 @@
    "colors": [
     "블랙"
    ],
-   "price": 1330000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/mf8mft6-jdp8hu.jpg"
   },
@@ -177,9 +401,65 @@
    "colors": [
     "베이지"
    ],
-   "price": 324000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/mvtk008-1g7dg4c.jpg"
+  },
+  {
+   "id": "mto8pd1",
+   "type": "하이브리드",
+   "brand": "알톤",
+   "name": "엔도24",
+   "colors": [
+    "그레이"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mto8pd1-1epfdou.jpg"
+  },
+  {
+   "id": "m1lcgnga",
+   "type": "하이브리드",
+   "brand": "알톤",
+   "name": "퓨리어스 22",
+   "year": "2025",
+   "colors": [
+    "민트",
+    "베이지",
+    "핑크"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1lcgnga-1xq4t9r.jpg"
+  },
+  {
+   "id": "m1joj1ag",
+   "type": "하이브리드",
+   "brand": "알톤",
+   "name": "퓨리어스 24",
+   "year": "2025",
+   "colors": [
+    "민트",
+    "베이지",
+    "그레이"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1joj1ag-1vn2jp5.jpg"
+  },
+  {
+   "id": "m1m26yot",
+   "type": "MTB",
+   "brand": "코난트",
+   "name": "20R",
+   "year": "2026",
+   "colors": [
+    "블랙",
+    "블루"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1m26yot-114qhzj.jpg"
   },
   {
    "id": "mlu280k",
@@ -188,11 +468,12 @@
    "name": "22D",
    "year": "2025",
    "colors": [
+    "블랙",
     "화이트"
    ],
-   "price": 397000,
+   "price": null,
    "stock": true,
-   "photo": "data/photos/mlu280k-11cx6ms.jpg"
+   "photo": "data/photos/mlu280k-1cyogqb.jpg"
   },
   {
    "id": "m1kdwqj3",
@@ -203,9 +484,35 @@
    "colors": [
     "네이비"
    ],
-   "price": 419000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m1kdwqj3-1aa63vg.jpg"
+  },
+  {
+   "id": "me2yh6y",
+   "type": "MTB",
+   "brand": "코난트",
+   "name": "24D",
+   "year": "2025",
+   "colors": [
+    "블루"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/me2yh6y-11pb1mo.jpg"
+  },
+  {
+   "id": "mhyswwk",
+   "type": "MTB",
+   "brand": "코난트",
+   "name": "24V",
+   "year": "2025",
+   "colors": [
+    "민트"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mhyswwk-1ipdihkL.jpg"
   },
   {
    "id": "m1kxpmx3",
@@ -216,7 +523,7 @@
    "colors": [
     "그린"
    ],
-   "price": 360000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m1kxpmx3-1qox9o5.jpg"
   },
@@ -229,9 +536,61 @@
    "colors": [
     "블랙"
    ],
-   "price": 440000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/mn9aea5-4wriu3.jpg"
+  },
+  {
+   "id": "m1cdo431",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "글림M24",
+   "year": "2023",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1cdo431-1xr6akn.jpg"
+  },
+  {
+   "id": "ma33suw",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "글림M30",
+   "year": "2023",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/ma33suw-gkqgb0.jpg"
+  },
+  {
+   "id": "mmrpiei",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "라임스톤",
+   "year": "2021",
+   "colors": [
+    "핑크"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mmrpiei-b5epelL.jpg"
+  },
+  {
+   "id": "m13upkc2",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "로체스터 22",
+   "year": "2025",
+   "colors": [
+    "베이지"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m13upkc2-3ti1uy.jpg"
   },
   {
    "id": "m1gq65vh",
@@ -240,11 +599,237 @@
    "name": "로체스터 24",
    "year": "2026",
    "colors": [
-    "블랙"
+    "블랙",
+    "베이지"
    ],
-   "price": 380000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m1gq65vh-5tkp1lL.jpg"
+  },
+  {
+   "id": "m1g66yhj",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "로체스터 26",
+   "year": "2026",
+   "colors": [
+    "블루"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1g66yhj-1fi8mds.jpg"
+  },
+  {
+   "id": "m64gzdu",
+   "type": "MTB",
+   "brand": "코난트",
+   "name": "마젠타 29D",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m64gzdu-1pgjlf8.jpg"
+  },
+  {
+   "id": "mjvte27",
+   "type": "MTB",
+   "brand": "스타카토",
+   "name": "베타",
+   "year": "2024",
+   "colors": [
+    "블랙/레드"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mjvte27-g4g1x7.jpg"
+  },
+  {
+   "id": "m1qwz6fv",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "보마크 21MD",
+   "year": "2024",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1qwz6fv-zsif22L.jpg"
+  },
+  {
+   "id": "m483htz",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "샌드스톤2.5",
+   "year": "2023",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m483htz-10bpp26.jpg"
+  },
+  {
+   "id": "m4mc2wv",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "샌드스톤3.5",
+   "year": "2022",
+   "colors": [
+    "유광블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m4mc2wv-2xojoi.jpg"
+  },
+  {
+   "id": "m16v4yx2",
+   "type": "MTB",
+   "brand": "산타자",
+   "name": "스카이라이더SF",
+   "year": "2026",
+   "colors": [
+    "블랙",
+    "블루",
+    "그레이"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m16v4yx2-lfeshk.jpg"
+  },
+  {
+   "id": "mjxxong",
+   "type": "MTB",
+   "brand": "스타카토",
+   "name": "스펙터 22",
+   "year": "2024",
+   "colors": [
+    "네온"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mjxxong-8awbp5.jpg"
+  },
+  {
+   "id": "mbm51ie",
+   "type": "MTB",
+   "brand": "산타자",
+   "name": "아더 XC30 M30",
+   "year": "2025",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mbm51ie-1c5vuxkL.jpg"
+  },
+  {
+   "id": "m1yw08xd",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "액시언 22D",
+   "year": "2021",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1yw08xd-o2fcc7.jpg"
+  },
+  {
+   "id": "m3f9c0r",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "액시언 24 HD",
+   "year": "2025",
+   "colors": [
+    "맷블루"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m3f9c0r-mk239vL.jpg"
+  },
+  {
+   "id": "mnlockd",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "어태커 20D",
+   "colors": [
+    "망고"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mnlockd-y9ef4n.jpg"
+  },
+  {
+   "id": "m1mxfegr",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "엑스포스 26",
+   "year": "2025",
+   "colors": [
+    "매트블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1mxfegr-eesvle.jpg"
+  },
+  {
+   "id": "m151xm3g",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "엑스포스D 24",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m151xm3g-6dcp1a.jpg"
+  },
+  {
+   "id": "mq9mfmz",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "엑스포스D 27.5",
+   "year": "2025",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mq9mfmz-11ie7rj.jpg"
+  },
+  {
+   "id": "m1rdsrh",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "엑시언 207 i",
+   "year": "2025",
+   "colors": [
+    "베이지",
+    "블랙",
+    "민트"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1rdsrh-8soqy4.jpg"
+  },
+  {
+   "id": "m17qupqu",
+   "type": "MTB",
+   "brand": "산타자",
+   "name": "엠버 1.0 22",
+   "year": "2026",
+   "colors": [
+    "블랙",
+    "블루"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m17qupqu-1yclrpb.jpg"
   },
   {
    "id": "m18atx4s",
@@ -253,11 +838,49 @@
    "name": "엠버 1.0 24",
    "year": "2026",
    "colors": [
+    "블랙",
     "블루"
    ],
-   "price": 410000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m18atx4s-8g34j4.jpg"
+  },
+  {
+   "id": "m18ut4iq",
+   "type": "MTB",
+   "brand": "산타자",
+   "name": "엠버 1.0 26",
+   "year": "2026",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m18ut4iq-1eh80qd.jpg"
+  },
+  {
+   "id": "m17w5wka",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "쿼츠24",
+   "year": "2023",
+   "colors": [],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m17w5wka-15hkj02L.jpg"
+  },
+  {
+   "id": "mucudl6",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "탈레스2",
+   "year": "2023",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mucudl6-1uu4ljm.jpg"
   },
   {
    "id": "m1t5ohcz",
@@ -268,9 +891,49 @@
    "colors": [
     "매트그레이"
    ],
-   "price": 360000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m1t5ohcz-1ewixpc.jpg"
+  },
+  {
+   "id": "mmwidyw",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "테트라 D 22",
+   "year": "2025",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mmwidyw-7le4px.jpg"
+  },
+  {
+   "id": "m153vpbw",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "테트라 GS 20",
+   "year": "2025",
+   "colors": [
+    "화이트",
+    "핑크"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m153vpbw-1bhf8j6.jpg"
+  },
+  {
+   "id": "m1h9p1b6",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "테트라 HD 24",
+   "year": "2025",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m1h9p1b6-1d6dst6.jpg"
   },
   {
    "id": "mhh49sv",
@@ -281,7 +944,7 @@
    "colors": [
     "블랙"
    ],
-   "price": 535000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/mhh49sv-1t25uls.jpg"
   },
@@ -292,11 +955,78 @@
    "name": "테트라 HD 27.5",
    "year": "2025",
    "colors": [
-    "모스그린"
+    "모스그린",
+    "블랙"
    ],
-   "price": 505000,
+   "price": null,
    "stock": true,
    "photo": "data/photos/m1f0voc2-1n4jq3q.jpg"
+  },
+  {
+   "id": "mhehkjs",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "테트라 HD 27.5",
+   "year": "2023",
+   "colors": [
+    "새드그린"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mhehkjs-dummy6L.jpg"
+  },
+  {
+   "id": "mu440yx",
+   "type": "MTB",
+   "brand": "알톤",
+   "name": "하보크 21D",
+   "year": "2025",
+   "colors": [
+    "블랙"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mu440yx-ng1eq6.jpg"
+  },
+  {
+   "id": "m195k9j9",
+   "type": "MTB",
+   "brand": "코난트",
+   "name": "A370D EX",
+   "year": "2026",
+   "colors": [
+    "블랙/크롬",
+    "블랙/레드",
+    "에메랄드"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m195k9j9-19vg6sl.jpg"
+  },
+  {
+   "id": "m142dvov",
+   "type": "MTB",
+   "brand": "코난트",
+   "name": "A370HD",
+   "year": "2025",
+   "colors": [
+    "블랙/크롬"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/m142dvov-5qzx8c.jpg"
+  },
+  {
+   "id": "mh72ub",
+   "type": "MTB",
+   "brand": "로얄베이비",
+   "name": "NEW 듀마 프리스타일 22D",
+   "colors": [
+    "핑크"
+   ],
+   "price": null,
+   "stock": true,
+   "photo": "data/photos/mh72ub-5t49oh.jpg"
   },
   {
    "id": "mqadw2n",
@@ -306,21 +1036,34 @@
    "colors": [
     "매트블랙"
    ],
-   "price": 655000,
+   "price": null,
    "stock": false,
    "photo": "data/photos/mqadw2n-1h8cnm1.jpg"
   },
   {
-   "id": "mx7ytwk",
-   "type": "미니벨로",
-   "brand": "산타자",
-   "name": "미니라이드 FD 클래식",
+   "id": "m12yypjj",
+   "type": "전기자전거",
+   "brand": "모두스포츠",
+   "name": "부릉이 플렉스",
    "colors": [
-    "그린"
+    "블랙"
    ],
-   "price": 470000,
+   "price": null,
    "stock": false,
-   "photo": "data/photos/mx7ytwk-1kgmwct.jpg"
+   "photo": "data/photos/m12yypjj-lgu5ym.jpg"
+  },
+  {
+   "id": "m18pe9qz",
+   "type": "전기자전거",
+   "brand": "알톤",
+   "name": "알마타 FD",
+   "year": "2026",
+   "colors": [
+    "무광그레이"
+   ],
+   "price": null,
+   "stock": false,
+   "photo": "data/photos/m18pe9qz-2ejnyf.jpg"
   },
   {
    "id": "m1999esw",
@@ -331,7 +1074,7 @@
    "colors": [
     "블랙"
    ],
-   "price": 1390000,
+   "price": null,
    "stock": false,
    "photo": "data/photos/m1999esw-vg88rk.jpg"
   },
@@ -344,9 +1087,35 @@
    "colors": [
     "블랙"
    ],
-   "price": 1490000,
+   "price": null,
    "stock": false,
    "photo": "data/photos/mcs3rap-1s9rzhf.jpg"
+  },
+  {
+   "id": "m1y1ub54",
+   "type": "전기자전거",
+   "brand": "알톤",
+   "name": "엠플러스 16",
+   "year": "2026",
+   "colors": [
+    "베이지"
+   ],
+   "price": null,
+   "stock": false,
+   "photo": "data/photos/m1y1ub54-13wvxld.jpg"
+  },
+  {
+   "id": "myj60up",
+   "type": "전기자전거",
+   "brand": "알톤",
+   "name": "엠플러스 20",
+   "year": "2026",
+   "colors": [
+    "블루"
+   ],
+   "price": null,
+   "stock": false,
+   "photo": "data/photos/myj60up-1keuow9.jpg"
   },
   {
    "id": "murlrdo",
@@ -357,9 +1126,36 @@
    "colors": [
     "블랙"
    ],
-   "price": 425000,
+   "price": null,
    "stock": false,
    "photo": "data/photos/murlrdo-rqvv2m.jpg"
+  },
+  {
+   "id": "mw7txto",
+   "type": "MTB",
+   "brand": "산타자",
+   "name": "크라이저 2.1",
+   "year": "2026",
+   "colors": [
+    "블랙블루",
+    "블랙"
+   ],
+   "price": null,
+   "stock": false,
+   "photo": "data/photos/mw7txto-1cg7y1kL.jpg"
+  },
+  {
+   "id": "m18vcwu5",
+   "type": "MTB",
+   "brand": "스마트",
+   "name": "테트라 GS 20",
+   "year": "2026",
+   "colors": [
+    "그레이"
+   ],
+   "price": null,
+   "stock": false,
+   "photo": "data/photos/m18vcwu5-ppsylnL.jpg"
   }
  ]
 }
