@@ -123,7 +123,7 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
 .sl h3{font-size:24px;margin-top:20px;line-height:1.25}.sl p{margin-top:8px;color:var(--sub)}
 </style>
 <section class="ln st" id="stock" aria-labelledby="t" hidden><div class="w hd"><div><h2 id="t">지금 매장에 있는 자전거 <span class="lv">실시간 재고</span></h2><p>매장 재고 프로그램과 연결돼 있어서, 팔리면 저절로 품절로 바뀌어요.</p></div></div>
-<div class="ft"><div role="group" aria-label="브랜드 고르기"><span>브랜드</span></div><div role="group" aria-label="종류 고르기"><span>종류</span></div></div>
+<div class="ft"><div role="group" aria-label="브랜드 고르기"><span>브랜드</span></div><div role="group" aria-label="종류 고르기"><span>종류</span></div><div role="group" aria-label="바퀴 크기 고르기"><span>인치</span></div></div>
 <div class="sw"><ul class="sl" tabindex="0" aria-label="지금 매장에 있는 자전거 목록, 옆으로 넘겨 보기"></ul><div class="nv"><button type="button" data-d="-1" aria-label="매장 자전거 이전"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" data-d="1" aria-label="매장 자전거 다음"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></div><div class="w"><p class="as"></p></div></section>
 <!-- 아래 두 칸은 휠로그 재고를 못 읽을 때만 대신 보입니다 -->
 <section class="ln alt" aria-labelledby="e" hidden><div class="w hd"><h2 id="e">전기자전거</h2></div>
@@ -322,6 +322,8 @@ document.getElementById('gs').addEventListener('click', e => { if (document.getE
 const get = f => fetch(f, { cache: 'no-cache' }).then(x => x.ok ? x.json() : null).catch(() => null);
 const ok = f => typeof f === 'string' && /^data\/(photos|site)\/[\w.-]+\.(jpe?g|png|webp)$/i.test(f);
 // 휠로그가 올린 스펙: [항목, 값] 목록 (항목이 비면 값만 한 줄)
+// 휠로그가 올린 바퀴 크기: 숫자면 「인치」를 붙임 (27.5 → 27.5인치, 700C는 그대로)
+const inch = i => { const v = String(i.inch || '').trim().slice(0, 12); return /^\d+(\.\d+)?$/.test(v) ? v + '인치' : v; };
 const sp = i => (Array.isArray(i.spec) ? i.spec : []).filter(x => Array.isArray(x) && String(x[1] || '').trim()).slice(0, 40).map(([a, b]) => [String(a || '').trim().slice(0, 40), String(b).trim().slice(0, 200)]);
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
 // 휠로그 예전 판은 이름 앞에 연식과 브랜드 줄임말이 붙어 있어서 여기서 뺍니다. 새 판(year 칸이 있음)은 그대로 씁니다.
@@ -343,7 +345,7 @@ stock.then(j => {
   if (!L.length) return alt();
   const F = ['전기자전거', 'MTB', '로드', '미니벨로'], at = v => (F.indexOf(v) + 1) || 99;
   L.sort((a, b) => (!!b.stock - !!a.stock) || at(a.type) - at(b.type));
-  const box = document.getElementById('stock'), ul = box.querySelector('ul'), on = { type: '', brand: '' }, R = [], B = [];
+  const box = document.getElementById('stock'), ul = box.querySelector('ul'), on = { type: '', brand: '', inch: '' }, R = [], B = [];
   ul.classList.toggle('one', L.length === 1);
 
   // 자전거를 누르면 큰 사진 · 이름 · 가격 · 색 · 스펙 표
@@ -352,7 +354,7 @@ stock.then(j => {
     const y = /^\d{4}$/.test(String(i.year || '')) ? i.year + '년식' : '', c = Array.isArray(i.colors) ? i.colors.filter(Boolean).join(', ') : '';
     const g = el('img'); g.src = i.photo; g.alt = t; const ph = el('div', 'ph'); ph.append(g);
     const w = el('div', 'in'); w.append(el('h2', '', t));
-    const k = [i.type, y, c && '색 ' + c].filter(Boolean).join(' · '); if (k) w.append(el('p', 'k', k));
+    const k = [i.type, inch(i), y, c && '색 ' + c].filter(Boolean).join(' · '); if (k) w.append(el('p', 'k', k));
     w.append(el('p', 'pr', (typeof i.price === 'number' && i.price > 0 ? i.price.toLocaleString('ko-KR') + '원' + (i.price_from ? '부터' : '') : '가격 문의') + (i.stock ? '' : ' · 품절')));
     const S = sp(i);
     if (S.length) { const tb = el('table'); S.forEach(([a, b]) => { const tr = el('tr'); if (a) tr.append(el('th', '', a), el('td', '', b)); else { const d = el('td', '', b); d.colSpan = 2; tr.append(d); } tb.append(tr); }); w.append(tb); }
@@ -363,24 +365,26 @@ stock.then(j => {
   dg.addEventListener('click', e => { if (e.target === dg) dg.close(); });
 
   const show = () => {
-    R.forEach(x => { x.li.hidden = !!((on.type && x.type !== on.type) || (on.brand && x.brand !== on.brand)); });
-    B.forEach(x => { x.b.setAttribute('aria-pressed', on[x.k] === x.v); const o = x.k === 'type' ? 'brand' : 'type'; x.b.disabled = !!x.v && !R.some(y => y[x.k] === x.v && (!on[o] || y[o] === on[o])); });
+    const K = ['brand', 'type', 'inch'], fit = (x, skip) => K.every(k => k === skip || !on[k] || x[k] === on[k]);
+    R.forEach(x => { x.li.hidden = !fit(x); });
+    B.forEach(x => { x.b.setAttribute('aria-pressed', on[x.k] === x.v); x.b.disabled = !!x.v && !R.some(y => y[x.k] === x.v && fit(y, x.k)); });
     ul.scrollLeft = 0; box.hidden = !R.length; if (!R.length) alt(); dispatchEvent(new Event('resize'));
   };
   L.forEach(i => {
-    const li = el('li', i.stock ? '' : 'out'), t = title(i, old), row = { li, type: String(i.type || '').trim(), brand: String(i.brand || '').trim() };
+    const li = el('li', i.stock ? '' : 'out'), t = title(i, old), row = { li, type: String(i.type || '').trim(), brand: String(i.brand || '').trim(), inch: inch(i) };
     const g = el('img'); g.loading = 'lazy'; g.alt = t; g.width = 400; g.height = 300; g.src = i.photo;
     g.onerror = () => { li.remove(); R.splice(R.indexOf(row), 1); show(); };
     const ph = el('div', 'ph'); ph.append(g); if (!i.stock) ph.append(el('div', 'bd', '품절')); const hb = el('button', '', t); hb.type = 'button'; hb.onclick = () => { if (!ul.classList.contains('drag')) open(i, t, ph.className); }; const h = el('h3'); h.append(hb); li.append(ph, h);
     const y = /^\d{4}$/.test(String(i.year || '')) ? i.year + '년식' : '', c = Array.isArray(i.colors) ? i.colors.filter(Boolean).join(', ') : '';
-    const k = [row.type, y, c].filter(Boolean).join(', '); if (k) li.append(el('p', 'k', k));
+    const k = [row.type, row.inch, y, c].filter(Boolean).join(', '); if (k) li.append(el('p', 'k', k));
     li.append(el('p', 'pr', typeof i.price === 'number' && i.price > 0 ? i.price.toLocaleString('ko-KR') + '원' + (i.price_from ? '부터' : '') : '가격 문의'));
     if (i.stock) li.append(el('span', 's', '매장에 있어요')); if (sp(i).length) li.append(el('span', 'mo', '스펙 보기')); ul.append(li); R.push(row);
   });
 
   box.querySelectorAll('.ft div').forEach((d, n) => {
-    const k = n ? 'type' : 'brand', V = [...new Set(R.map(x => x[k]).filter(Boolean))];
-    if (n) V.sort((a, b) => at(a) - at(b));
+    const k = ['brand', 'type', 'inch'][n], V = [...new Set(R.map(x => x[k]).filter(Boolean))];
+    if (n === 1) V.sort((a, b) => at(a) - at(b));
+    if (n === 2) { const w = v => /^700/.test(v) ? 1e3 : parseFloat(v) || -1; V.sort((a, b) => w(b) - w(a)); }
     if (V.length < 2) { d.hidden = true; return; }
     ['', ...V].forEach(v => { const b = el('button', '', v || '전체'); b.type = 'button'; b.onclick = () => { on[k] = v; show(); }; B.push({ b, k, v }); d.append(b); });
   });
