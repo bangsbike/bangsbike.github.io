@@ -104,6 +104,14 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
 .ft span{flex:none;align-self:center;width:46px;color:var(--sub);font-size:14px}
 .ft button[aria-pressed=true]{background:#fff;border-color:#fff;color:#0a0f24}@media(min-width:760px){.ft div{flex-wrap:wrap}}.ft button:disabled{opacity:.35;cursor:default}
 .gl .sl li{flex-basis:min(84vw,560px)}.gl .sl li img{height:auto;aspect-ratio:4/3;object-fit:cover;padding:0;background:var(--up)}.gl .sl p{margin-top:12px}
+.st li{position:relative}.st h3 button{all:unset;cursor:pointer}.st h3 button::after{content:"";position:absolute;inset:0;z-index:3}.st h3 button:focus-visible::after{outline:3px solid #fff;outline-offset:-3px}
+.st .mo{display:inline-block;margin-top:10px;font-size:15px;color:#dfe5ff;border-bottom:1px solid #dfe5ff80}
+#bk{border:0;padding:0;width:min(94vw,720px);max-height:92svh;background:#0e1430;color:var(--ink);border-radius:18px;box-shadow:0 30px 80px #000c}#bk::backdrop{background:#04071acc}
+#bk .x{position:sticky;top:0;float:right;z-index:2;margin:12px 12px -64px 0;width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:#0a0f24;font-size:26px;font-weight:700;cursor:pointer;box-shadow:0 4px 16px #0008}
+#bk .ph{display:block;height:min(70vw,440px);background:radial-gradient(75% 62% at 50% 50%,#fff 0,#e3e8fb 34%,#98a5dc 72%,#46549f 100%)}#bk .ph img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;filter:brightness(1.1)}
+#bk .in{padding:24px 24px 32px}#bk h2{font-size:clamp(26px,4vw,38px)}#bk .k{color:var(--sub);margin-top:6px;font-size:17px}#bk .pr{color:var(--gold);font-size:26px;font-weight:800;margin-top:10px}
+#bk table{width:100%;border-collapse:collapse;margin-top:24px;font-size:16px}#bk th,#bk td{text-align:left;vertical-align:top;padding:11px 8px;border-top:1px solid #ffffff22;overflow-wrap:anywhere}#bk th{width:32%;color:#b9c0dc;font-weight:600}#bk td[colspan]{color:#dfe5ff}
+#bk .go{margin-top:26px}@media(min-width:900px){#bk{width:min(80vw,860px)}#bk .x{width:60px;height:60px;font-size:30px}#bk table{font-size:17px}}
 .st .k{color:var(--sub);margin-top:4px}.st .pr{color:var(--gold);font-size:21px;font-weight:600;margin-top:10px}
 .st .s{display:inline-block;margin-top:12px;padding:3px 14px;border-radius:99px;background:#dfe5ff;color:#0f1a4a;font-weight:600;font-size:15px}
 .st .out .ph{background:radial-gradient(75% 62% at 50% 50%,#f1f1f1 0,#cfcfcf 45%,#8b8b8b 100%)}.st .sl .out .ph img{filter:grayscale(1) brightness(1.1);opacity:.5}
@@ -239,6 +247,7 @@ footer .lo{height:64px;margin-bottom:18px}
 </style>
 <footer><div class="w"><div><svg class="lo" viewBox="0 0 400 203.2" role="img" aria-label="방스바이크 로고"><use href=#lg /></svg><strong>방스바이크</strong><p>경기도 수원시 영통구 태장로 81, 101-1호<br>070-8064-8271</p></div>
 <div class="go" style="margin:0"><a class="b" href="https://map.naver.com/p/search/%EC%95%8C%ED%86%A4%EC%9E%90%EC%A0%84%EA%B1%B0%20%EB%B0%A9%EC%8A%A4%EB%B0%94%EC%9D%B4%ED%81%AC">네이버 리뷰 보기</a><a class="b" href="https://search.google.com/local/writereview?placeid=ChIJ6T8j3FZFezUR5kJNEJse6gI">구글 후기 남기기</a><a class="b" href="https://blog.naver.com/bangsbike">블로그 보기</a><span class="b soon" id="store">스마트스토어 준비 중</span></div></div></footer>
+<dialog id="bk"></dialog>
 <nav class="bar" aria-label="바로 연락"><a class="b f" href="tel:070-8064-8271">전화하기</a><a class="b" href="#visit">찾아오는 길</a></nav>
 
 <script>
@@ -312,6 +321,8 @@ document.getElementById('gs').addEventListener('click', e => { if (document.getE
 // 휠로그가 올린 재고와 사진 (data 폴더는 읽기만 합니다)
 const get = f => fetch(f, { cache: 'no-cache' }).then(x => x.ok ? x.json() : null).catch(() => null);
 const ok = f => typeof f === 'string' && /^data\/(photos|site)\/[\w.-]+\.(jpe?g|png|webp)$/i.test(f);
+// 휠로그가 올린 스펙: [항목, 값] 목록 (항목이 비면 값만 한 줄)
+const sp = i => (Array.isArray(i.spec) ? i.spec : []).filter(x => Array.isArray(x) && String(x[1] || '').trim()).slice(0, 40).map(([a, b]) => [String(a || '').trim().slice(0, 40), String(b).trim().slice(0, 200)]);
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
 // 휠로그 예전 판은 이름 앞에 연식과 브랜드 줄임말이 붙어 있어서 여기서 뺍니다. 새 판(year 칸이 있음)은 그대로 씁니다.
 const title = (i, old) => {
@@ -335,6 +346,22 @@ stock.then(j => {
   const box = document.getElementById('stock'), ul = box.querySelector('ul'), on = { type: '', brand: '' }, R = [], B = [];
   ul.classList.toggle('one', L.length === 1);
 
+  // 자전거를 누르면 큰 사진 · 이름 · 가격 · 색 · 스펙 표
+  const dg = document.getElementById('bk');
+  const open = (i, t) => {
+    const y = /^\d{4}$/.test(String(i.year || '')) ? i.year + '년식' : '', c = Array.isArray(i.colors) ? i.colors.filter(Boolean).join(', ') : '';
+    const g = el('img'); g.src = i.photo; g.alt = t; const ph = el('div', 'ph'); ph.append(g);
+    const w = el('div', 'in'); w.append(el('h2', '', t));
+    const k = [i.type, y, c && '색 ' + c].filter(Boolean).join(' · '); if (k) w.append(el('p', 'k', k));
+    w.append(el('p', 'pr', (typeof i.price === 'number' && i.price > 0 ? i.price.toLocaleString('ko-KR') + '원' + (i.price_from ? '부터' : '') : '가격 문의') + (i.stock ? '' : ' · 품절')));
+    const S = sp(i);
+    if (S.length) { const tb = el('table'); S.forEach(([a, b]) => { const tr = el('tr'); if (a) tr.append(el('th', '', a), el('td', '', b)); else { const d = el('td', '', b); d.colSpan = 2; tr.append(d); } tb.append(tr); }); w.append(tb); }
+    const go = el('div', 'go'), a = el('a', 'b f tel', '전화 문의 070-8064-8271'); a.href = 'tel:070-8064-8271'; go.append(a); w.append(go);
+    const x = el('button', 'x', '✕'); x.type = 'button'; x.setAttribute('aria-label', '닫기'); x.onclick = () => dg.close();
+    dg.replaceChildren(x, ph, w); dg.setAttribute('aria-label', t); dg.showModal(); dg.scrollTop = 0;
+  };
+  dg.addEventListener('click', e => { if (e.target === dg) dg.close(); });
+
   const show = () => {
     R.forEach(x => { x.li.hidden = !!((on.type && x.type !== on.type) || (on.brand && x.brand !== on.brand)); });
     B.forEach(x => { x.b.setAttribute('aria-pressed', on[x.k] === x.v); const o = x.k === 'type' ? 'brand' : 'type'; x.b.disabled = !!x.v && !R.some(y => y[x.k] === x.v && (!on[o] || y[o] === on[o])); });
@@ -344,11 +371,11 @@ stock.then(j => {
     const li = el('li', i.stock ? '' : 'out'), t = title(i, old), row = { li, type: String(i.type || '').trim(), brand: String(i.brand || '').trim() };
     const g = el('img'); g.loading = 'lazy'; g.alt = t; g.width = 400; g.height = 300; g.src = i.photo;
     g.onerror = () => { li.remove(); R.splice(R.indexOf(row), 1); show(); };
-    const ph = el('div', 'ph'); ph.append(g); if (!i.stock) ph.append(el('div', 'bd', '품절')); li.append(ph, el('h3', '', t));
+    const ph = el('div', 'ph'); ph.append(g); if (!i.stock) ph.append(el('div', 'bd', '품절')); const hb = el('button', '', t); hb.type = 'button'; hb.onclick = () => { if (!ul.classList.contains('drag')) open(i, t, ph.className); }; const h = el('h3'); h.append(hb); li.append(ph, h);
     const y = /^\d{4}$/.test(String(i.year || '')) ? i.year + '년식' : '', c = Array.isArray(i.colors) ? i.colors.filter(Boolean).join(', ') : '';
     const k = [row.type, y, c].filter(Boolean).join(', '); if (k) li.append(el('p', 'k', k));
     li.append(el('p', 'pr', typeof i.price === 'number' && i.price > 0 ? i.price.toLocaleString('ko-KR') + '원' + (i.price_from ? '부터' : '') : '가격 문의'));
-    if (i.stock) li.append(el('span', 's', '매장에 있어요')); ul.append(li); R.push(row);
+    if (i.stock) li.append(el('span', 's', '매장에 있어요')); if (sp(i).length) li.append(el('span', 'mo', '스펙 보기')); ul.append(li); R.push(row);
   });
 
   box.querySelectorAll('.ft div').forEach((d, n) => {
