@@ -276,7 +276,7 @@ footer .lo{height:64px;margin-bottom:18px}
 #stock .ft button[aria-pressed=true]{background:#1d475f;border-color:#1d475f;color:#fff}#stock .ft button[aria-pressed=true] i{color:#cfe0e7}#stock .ft button[aria-pressed=true] img{background:#fff;border-radius:8px}
 #stock .sw{margin-top:48px}#stock .sl{gap:44px 26px}#stock .sl li,#stock .sl li:hover{padding:0;background:none;border:0;border-radius:0}
 #stock .ph,#stock .out .ph{aspect-ratio:18/13;background:#fff;border:1px solid var(--line);border-radius:12px}#stock .ph::after{display:none}#stock .sl .ph img{padding:0;filter:none}#stock .sl .out .ph img{filter:grayscale(1);opacity:.4}
-#stock .sl h3{font-size:21px;margin-top:16px}#stock .k{font-size:15px;color:var(--sub);margin-top:4px}#stock .sl .pr,#stock .s,#stock .mo{display:none}#stock .bd{background:#14272fc9;font-size:18px;padding:9px 0;letter-spacing:0;text-indent:0}#stock .out h3{color:#7c8d95}#stock .as{text-align:center;color:var(--sub)}
+#stock .sl h3{font-size:21px;margin-top:16px}#stock .k{font-size:15px;color:var(--sub);margin-top:4px}#stock .sl .pr,#stock .s{display:none}#stock .mo{margin-left:0;color:#1d475f;border-color:#1d475f80;font-size:15px;font-weight:600}#stock .bd{background:#14272fc9;font-size:18px;padding:9px 0;letter-spacing:0;text-indent:0}#stock .out h3{color:#7c8d95}#stock .as{text-align:center;color:var(--sub)}
 #stock .more{font:600 17px/1 inherit;font-family:inherit;background:#1d475f;color:#fff;margin-top:52px;min-width:260px}
 @media(min-width:1100px){#stock .sl{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .ord{padding-top:0}.ord .w>div{border:0;background:#e2eef1;border-radius:16px}.lead{padding-block:96px 72px}
@@ -369,7 +369,9 @@ const ok = f => typeof f === 'string' && /^data\/(photos|site)\/[\w.-]+\.(jpe?g|
 // 휠로그가 올린 스펙: [항목, 값] 목록 (항목이 비면 값만 한 줄)
 // 휠로그가 올린 바퀴 크기: 숫자면 「인치」를 붙임 (27.5 → 27.5인치, 700C는 그대로)
 const inch = i => { const v = String(i.inch || '').trim().slice(0, 12); return /^\d+(\.\d+)?$/.test(v) ? v + '인치' : v; };
-const sp = i => (Array.isArray(i.spec) ? i.spec : []).filter(x => Array.isArray(x) && String(x[1] || '').trim()).slice(0, 40).map(([a, b]) => [String(a || '').trim().slice(0, 40), String(b).trim().slice(0, 200)]);
+// 휠로그에 스펙이 없으면 spec.json(제조사 홈페이지에서 옮긴 스펙)을 자전거 번호로 찾아 씁니다
+let more = {};
+const sp = i => (Array.isArray(i.spec) && i.spec.length ? i.spec : Array.isArray(more[i.id]) ? more[i.id] : []).filter(x => Array.isArray(x) && String(x[1] || '').trim()).slice(0, 40).map(([a, b]) => [String(a || '').trim().slice(0, 40), String(b).trim().slice(0, 200)]);
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
 // 휠로그 예전 판은 이름 앞에 연식과 브랜드 줄임말이 붙어 있어서 여기서 뺍니다. 새 판(year 칸이 있음)은 그대로 씁니다.
 const title = (i, old) => {
@@ -386,7 +388,7 @@ const title = (i, old) => {
 const PH = new Set('m1afy99d-1h8cnm1 mw7d414-6uwfuy m1i87njd-j8yujk m9uaufx-uunn6s m1i0dqan-ce4o2o maeblzu-1hwt1el m1mxe7dh-1m7ykua m1f8ayyc-18erx9w m1nxusfr-1fcmpwm mx7ytwk-1kgmwct m1247lz4-1az9avd m1gifm51-jcpjv2 m71yfvi-11k1xcu mmet8tf-1lyzysv m12tkqrf-1v5y4o6 m4d078i-133brpw m1fjejrp-nsqyla m19feu92-1j7e81o m5h0041-1sk2a0d m17psxdd-6bx5cx m62s6s1-1xecm0i mf8mft6-jdp8hu mvtk008-1g7dg4c mto8pd1-1epfdou m1lcgnga-1xq4t9r m1joj1ag-1vn2jp5 m1m26yot-114qhzj mlu280k-1cyogqb m1kdwqj3-1aa63vg me2yh6y-11pb1mo mhyswwk-1ipdihkL m1kxpmx3-1qox9o5 mn9aea5-4wriu3 m1cdo431-1xr6akn ma33suw-gkqgb0 mmrpiei-b5epelL m13upkc2-3ti1uy m1gq65vh-5tkp1lL m1g66yhj-1fi8mds m64gzdu-1pgjlf8 mjvte27-g4g1x7 m1qwz6fv-zsif22L m483htz-10bpp26 m4mc2wv-2xojoi m16v4yx2-lfeshk mjxxong-8awbp5 mbm51ie-1c5vuxkL m1yw08xd-o2fcc7 m3f9c0r-mk239vL mnlockd-y9ef4n m1mxfegr-eesvle m151xm3g-6dcp1a mq9mfmz-11ie7rj m1rdsrh-8soqy4 m17qupqu-1yclrpb m18atx4s-8g34j4 m18ut4iq-1eh80qd m17w5wka-15hkj02L mucudl6-1uu4ljm m1t5ohcz-1ewixpc mmwidyw-7le4px m153vpbw-1bhf8j6 m1h9p1b6-1d6dst6 mhh49sv-1t25uls m1f0voc2-1n4jq3q mhehkjs-dummy6L mu440yx-ng1eq6 m195k9j9-19vg6sl m142dvov-5qzx8c mh72ub-5t49oh mqadw2n-1h8cnm1 m12yypjj-lgu5ym m18pe9qz-2ejnyf m1999esw-vg88rk mcs3rap-1s9rzhf m1y1ub54-13wvxld myj60up-1keuow9 murlrdo-rqvv2m mw7txto-1cg7y1kL m18vcwu5-ppsylnL'.split(' '));
 const pic = i => { const n = i.photo.split('/').pop().replace(/\.\w+$/, ''); return PH.has(n) ? `img/ph/${n}.webp` : i.photo; };
 
-const stock = get('data/products.json'), month = get('data/month.json');
+const stock = Promise.all([get('data/products.json'), get('spec.json')]).then(([j, s]) => { more = s || {}; return j; }), month = get('data/month.json');
 stock.then(j => {
   const all = (j && Array.isArray(j.items) ? j.items : []).filter(Boolean), old = !all.some(i => 'year' in i);
   const L = all.filter(i => i.name && ok(i.photo) && !/아동|어린이|주니어|유아/.test(i.type || ''));
