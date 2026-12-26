@@ -140,7 +140,7 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
 </style>
 <section class="ln st" id="stock" aria-labelledby="t" hidden><div class="w hd"><div><h2 id="t">어떤 자전거 찾으세요?</h2><p>매장에 있는 자전거예요. 가격과 재고는 전화로 바로 알려 드려요.</p></div></div>
 <div class="ft"><div role="group" aria-label="브랜드 고르기"><span>브랜드</span></div><div role="group" aria-label="종류 고르기"><span>종류</span></div><div role="group" aria-label="바퀴 크기 고르기"><span>인치</span></div></div>
-<div class="sw"><ul class="sl" tabindex="0" aria-label="지금 매장에 있는 자전거 목록"></ul><div class="nv"><button type="button" data-d="-1" aria-label="매장 자전거 이전"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" data-d="1" aria-label="매장 자전거 다음"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></div><div class="w"><p class="as"></p></div></section>
+<div class="sw"><ul class="sl" tabindex="0" aria-label="지금 매장에 있는 자전거 목록"></ul><div class="nv"><button type="button" data-d="-1" aria-label="매장 자전거 이전"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button type="button" data-d="1" aria-label="매장 자전거 다음"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div></div><div class="w"><p class="as"></p><p class="al"><a href="/bike/">자전거 전체 목록</a></p></div></section>
 <!-- 아래 두 칸은 휠로그 재고를 못 읽을 때만 대신 보입니다 -->
 <section class="ln alt" aria-labelledby="e" hidden><div class="w hd"><h2 id="e">전기자전거</h2></div>
 <div class="sw"><ul class="sl" tabindex="0" aria-label="전기자전거 목록, 옆으로 넘겨 보기">
@@ -220,6 +220,7 @@ footer .go{justify-content:flex-end;max-width:640px}.go{display:flex;flex-wrap:w
   <div><dt>타 매장 구매 자전거도</dt><dd>전기자전거 수리와 일반자전거 수리 모두 가능합니다.</dd></div>
   <div><dt>방문 전 전화 한 통</dt><dd>필요한 부품이 있는지 미리 확인해 드립니다.</dd></div></dl>
   <a class="b f tel" href="tel:070-8064-8271">수리 문의 070-8064-8271</a></div></section>
+<section class="yt" id="video" aria-labelledby="yt" hidden><div class="w"><h2 id="yt">영상으로 보는 방스바이크</h2><ul></ul><p><a class="b" id="ych" href="https://www.youtube.com/@bangsbike">유튜브 채널 보기</a></p></div></section>
 <section class="vch"><div class="w"><h2>온누리상품권 사용 가능</h2><p>매장에서 결제하실 때 말씀해 주세요.</p><div id="deal" hidden></div></div></section>
 
 <style>
@@ -277,6 +278,10 @@ footer .lo{height:64px;margin-bottom:18px}
 #stock .sw{margin-top:48px}#stock .sl{gap:44px 26px}#stock .sl li,#stock .sl li:hover{padding:0;background:none;border:0;border-radius:0}
 #stock .ph,#stock .out .ph{aspect-ratio:18/13;background:#fff;border:1px solid var(--line);border-radius:12px}#stock .ph::after{display:none}#stock .sl .ph img{padding:0;filter:none}#stock .sl .out .ph img{filter:grayscale(1);opacity:.4}
 #stock .sl h3{font-size:21px;margin-top:16px}#stock .k{font-size:15px;color:var(--sub);margin-top:4px}#stock .sl .pr,#stock .s{display:none}#stock .mo{margin-left:0;color:#1d475f;border-color:#1d475f80;font-size:15px;font-weight:600}#stock .bd{background:#14272fc9;font-size:18px;padding:9px 0;letter-spacing:0;text-indent:0}#stock .out h3{color:#7c8d95}#stock .as{text-align:center;color:var(--sub)}
+#stock .al{text-align:center;margin-top:10px}#stock .al a{display:inline-block;padding:8px 12px;font-weight:600;color:#1d475f}#bk .pg{margin:18px 0 0}#bk .pg a{display:inline-block;padding:8px 0;font-weight:600;color:#1d475f}
+.yt{padding-block:88px}.yt ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}.yt li>div{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#16384b}.yt :is(img,iframe){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.yt button{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}.yt button i{position:relative;width:68px;height:68px;border-radius:50%;background:#e9c582;display:grid;place-items:center;box-shadow:0 6px 24px #10303f80}.yt button svg{width:28px;height:28px;margin-left:4px;fill:#14272f}.yt h3{font-size:18px;line-height:1.35;margin-top:12px}.yt .b{margin-top:36px}
+@media(max-width:759px){.yt{padding-block:64px}.yt ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.yt h3{font-size:16px}}
 #stock .more{font:600 17px/1 inherit;font-family:inherit;background:#1d475f;color:#fff;margin-top:52px;min-width:260px}
 @media(min-width:1100px){#stock .sl{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .ord{padding-top:0}.ord .w>div{border:0;background:#e2eef1;border-radius:16px}.lead{padding-block:96px 72px}
@@ -370,7 +375,7 @@ const ok = f => typeof f === 'string' && /^data\/(photos|site)\/[\w.-]+\.(jpe?g|
 // 휠로그가 올린 바퀴 크기: 숫자면 「인치」를 붙임 (27.5 → 27.5인치, 700C는 그대로)
 const inch = i => { const v = String(i.inch || '').trim().slice(0, 12); return /^\d+(\.\d+)?$/.test(v) ? v + '인치' : v; };
 // 휠로그에 스펙이 없으면 spec.json(제조사 홈페이지에서 옮긴 스펙)을 자전거 번호로 찾아 씁니다
-let more = {};
+let more = {}, PG = [];
 const sp = i => (Array.isArray(i.spec) && i.spec.length ? i.spec : Array.isArray(more[i.id]) ? more[i.id] : []).filter(x => Array.isArray(x) && String(x[1] || '').trim()).slice(0, 40).map(([a, b]) => [String(a || '').trim().slice(0, 40), String(b).trim().slice(0, 200)]);
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
 // 휠로그 예전 판은 이름 앞에 연식과 브랜드 줄임말이 붙어 있어서 여기서 뺍니다. 새 판(year 칸이 있음)은 그대로 씁니다.
@@ -388,7 +393,7 @@ const title = (i, old) => {
 const PH = new Set('m1afy99d-1h8cnm1 mw7d414-6uwfuy m1i87njd-j8yujk m9uaufx-uunn6s m1i0dqan-ce4o2o maeblzu-1hwt1el m1mxe7dh-1m7ykua m1f8ayyc-18erx9w m1nxusfr-1fcmpwm mx7ytwk-1kgmwct m1247lz4-1az9avd m1gifm51-jcpjv2 m71yfvi-11k1xcu mmet8tf-1lyzysv m12tkqrf-1v5y4o6 m4d078i-133brpw m1fjejrp-nsqyla m19feu92-1j7e81o m5h0041-1sk2a0d m17psxdd-6bx5cx m62s6s1-1xecm0i mf8mft6-jdp8hu mvtk008-1g7dg4c mto8pd1-1epfdou m1lcgnga-1xq4t9r m1joj1ag-1vn2jp5 m1m26yot-114qhzj mlu280k-1cyogqb m1kdwqj3-1aa63vg me2yh6y-11pb1mo mhyswwk-1ipdihkL m1kxpmx3-1qox9o5 mn9aea5-4wriu3 m1cdo431-1xr6akn ma33suw-gkqgb0 mmrpiei-b5epelL m13upkc2-3ti1uy m1gq65vh-5tkp1lL m1g66yhj-1fi8mds m64gzdu-1pgjlf8 mjvte27-g4g1x7 m1qwz6fv-zsif22L m483htz-10bpp26 m4mc2wv-2xojoi m16v4yx2-lfeshk mjxxong-8awbp5 mbm51ie-1c5vuxkL m1yw08xd-o2fcc7 m3f9c0r-mk239vL mnlockd-y9ef4n m1mxfegr-eesvle m151xm3g-6dcp1a mq9mfmz-11ie7rj m1rdsrh-8soqy4 m17qupqu-1yclrpb m18atx4s-8g34j4 m18ut4iq-1eh80qd m17w5wka-15hkj02L mucudl6-1uu4ljm m1t5ohcz-1ewixpc mmwidyw-7le4px m153vpbw-1bhf8j6 m1h9p1b6-1d6dst6 mhh49sv-1t25uls m1f0voc2-1n4jq3q mhehkjs-dummy6L mu440yx-ng1eq6 m195k9j9-19vg6sl m142dvov-5qzx8c mh72ub-5t49oh mqadw2n-1h8cnm1 m12yypjj-lgu5ym m18pe9qz-2ejnyf m1999esw-vg88rk mcs3rap-1s9rzhf m1y1ub54-13wvxld myj60up-1keuow9 murlrdo-rqvv2m mw7txto-1cg7y1kL m18vcwu5-ppsylnL'.split(' '));
 const pic = i => { const n = i.photo.split('/').pop().replace(/\.\w+$/, ''); return PH.has(n) ? `img/ph/${n}.webp` : i.photo; };
 
-const stock = Promise.all([get('data/products.json'), get('spec.json')]).then(([j, s]) => { more = s || {}; return j; }), month = get('data/month.json');
+const stock = Promise.all([get('data/products.json'), get('spec.json'), get('bike/list.json')]).then(([j, s, l]) => { more = s || {}; PG = Array.isArray(l) ? l : []; return j; }), month = get('data/month.json');
 stock.then(j => {
   const all = (j && Array.isArray(j.items) ? j.items : []).filter(Boolean), old = !all.some(i => 'year' in i);
   const L = all.filter(i => i.name && ok(i.photo) && !/아동|어린이|주니어|유아/.test(i.type || ''));
@@ -411,6 +416,7 @@ stock.then(j => {
     const S = sp(i);
     if (S.length) { const tb = el('table'); S.forEach(([a, b]) => { const tr = el('tr'); if (a) tr.append(el('th', '', a), el('td', '', b)); else { const d = el('td', '', b); d.colSpan = 2; tr.append(d); } tb.append(tr); }); w.append(tb); }
     const go = el('div', 'go'), a = el('a', 'b f tel', '전화 문의 070-8064-8271'); a.href = 'tel:070-8064-8271'; go.append(a); w.append(go);
+    if (PG.includes(i.id)) { const q = el('p', 'pg'), l = el('a', '', '이 자전거 페이지 열기'); l.href = '/bike/' + i.id + '/'; q.append(l); w.append(q); }
     const x = el('button', 'x', '✕'); x.type = 'button'; x.setAttribute('aria-label', '닫기'); x.onclick = () => dg.close();
     dg.replaceChildren(x, ph, w); dg.setAttribute('aria-label', t); dg.showModal(); dg.scrollTop = 0;
   };
@@ -511,6 +517,20 @@ get('data/site.json').then(j => {
     o.replaceChildren(...f.map(x => { const l = el('li'), i = el('img'); i.loading = 'lazy'; i.alt = '방스바이크 자전거 수리 사진'; i.onerror = () => l.remove(); i.src = x.f; l.append(i); return l; }));
     document.querySelector('.fix .in').textContent = '보이지 않는 곳까지 꼼꼼하게 정비합니다.';
   });
+});
+
+// 유튜브 영상: videos.json 에 적은 영상만 보여 줍니다. 누르기 전에는 사진만 있어서 페이지가 느려지지 않습니다.
+get('videos.json').then(j => {
+  const V = (j && Array.isArray(j.items) ? j.items : []).filter(v => v && /^[\w-]{11}$/.test(v.id) && v.title).slice(0, 4); if (!V.length) return;
+  const box = document.getElementById('video'), ul = box.querySelector('ul');
+  V.forEach(v => {
+    const li = el('li'), d = el('div'), g = el('img'), b = el('button'); g.loading = 'lazy'; g.alt = '';
+    g.onerror = () => { g.onerror = null; g.src = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`; }; g.src = `https://i.ytimg.com/vi/${v.id}/oar2.jpg`;
+    b.type = 'button'; b.setAttribute('aria-label', v.title + ' 영상 보기'); b.innerHTML = '<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></i>';
+    b.onclick = () => { const f = el('iframe'); f.title = v.title; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin'; f.src = `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1`; d.replaceChildren(f); };
+    d.append(g, b); li.append(d, el('h3', '', v.title)); ul.append(li);
+  });
+  box.hidden = false;
 });
 
 // 실제 주소에서만 구글 지도를 보여 줍니다.
