@@ -519,6 +519,17 @@ get('data/site.json').then(j => {
   });
 });
 
+// 영상이 시작될 때 유튜브가 저절로 켜는 자막을 끕니다. 손님이 나중에 직접 켜는 것은 그대로 둡니다.
+let YTR;
+const noCaption = f => {
+  YTR = YTR || new Promise(ok => { window.onYouTubeIframeAPIReady = ok; const s = el('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.append(s); });
+  YTR.then(() => {
+    let t0 = 0, p;
+    const off = () => { if (t0 && Date.now() - t0 > 6000) return; try { p.setOption('captions', 'track', {}); p.unloadModule('captions'); } catch (e) {} };
+    p = new YT.Player(f, { host: new URL(f.src).origin, events: { onReady: off, onApiChange: off, onStateChange: e => { if (e.data === 1) { if (!t0) { t0 = Date.now(); [300, 1000, 2500, 5000].forEach(n => setTimeout(off, n)); } off(); } } } });
+  });
+};
+
 // 유튜브 영상: videos.json 에 적은 영상만 보여 줍니다. 누르기 전에는 사진만 있어서 페이지가 느려지지 않습니다.
 get('videos.json').then(j => {
   const V = (j && Array.isArray(j.items) ? j.items : []).filter(v => v && /^[\w-]{11}$/.test(v.id) && v.title).slice(0, 4); if (!V.length) return;
@@ -527,7 +538,7 @@ get('videos.json').then(j => {
     const li = el('li'), d = el('div'), g = el('img'), b = el('button'); g.loading = 'lazy'; g.alt = '';
     g.onerror = () => { g.onerror = null; g.src = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`; }; g.src = `https://i.ytimg.com/vi/${v.id}/oar2.jpg`;
     b.type = 'button'; b.setAttribute('aria-label', v.title + ' 영상 보기'); b.innerHTML = '<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></i>';
-    b.onclick = () => { const f = el('iframe'); f.title = v.title; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin'; f.src = `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1`; d.replaceChildren(f); };
+    b.onclick = () => { const f = el('iframe'); f.title = v.title; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin'; f.src = `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=${location.origin}`; d.replaceChildren(f); noCaption(f); };
     d.append(g, b); li.append(d, el('h3', '', v.title)); ul.append(li);
   });
   box.hidden = false;
