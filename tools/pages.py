@@ -79,7 +79,7 @@ HEAD = '''<!DOCTYPE html>
 <main class="w">
 '''
 FOOT = '''</main>
-<footer><div class="w"><strong>방스바이크</strong><p>경기도 수원시 영통구 태장로 81, 101-1호 (빨간 「알톤스포츠 신영통점」 간판)<br><a href="tel:070-8064-8271">070-8064-8271</a></p><p><a href="/">홈페이지 처음으로</a> <a href="/bike/">자전거 전체</a> <a href="https://blog.naver.com/bangsbike">블로그</a></p></div></footer>
+<footer><div class="w"><strong>방스바이크</strong><p>경기도 수원시 영통구 태장로 81, 101-1호 (빨간 「알톤스포츠 신영통점」 간판)<br><a href="tel:070-8064-8271">070-8064-8271</a></p><p><a href="/">홈페이지 처음으로</a> <a href="/bike/">자전거 전체</a> <a href="https://blog.naver.com/bangsbike">블로그</a> <a href="https://www.youtube.com/@bangsbike">유튜브</a></p></div></footer>
 <nav class="bar" aria-label="바로 연락"><a class="b f" href="tel:070-8064-8271">전화하기</a><a class="b" href="/#visit">찾아오는 길</a></nav>
 </body>
 </html>
