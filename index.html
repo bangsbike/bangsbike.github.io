@@ -536,7 +536,7 @@ get('videos.json').then(j => {
   const box = document.getElementById('video'), ul = box.querySelector('ul');
   V.forEach(v => {
     const li = el('li'), d = el('div'), g = el('img'), b = el('button'); g.loading = 'lazy'; g.alt = '';
-    g.onerror = () => { g.onerror = null; g.src = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`; }; g.src = `https://i.ytimg.com/vi/${v.id}/oar2.jpg`;
+    g.onerror = () => { g.onerror = null; g.src = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`; }; g.src = `https://i.ytimg.com/vi/${v.id}/${/^oar[123]$/.test(v.pic) ? v.pic : 'oar2'}.jpg`;
     b.type = 'button'; b.setAttribute('aria-label', v.title + ' 영상 보기'); b.innerHTML = '<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></i>';
     b.onclick = () => { const f = el('iframe'); f.title = v.title; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.referrerPolicy = 'strict-origin-when-cross-origin'; f.src = `https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=${location.origin}`; d.replaceChildren(f); noCaption(f); };
     d.append(g, b); li.append(d, el('h3', '', v.title)); ul.append(li);
